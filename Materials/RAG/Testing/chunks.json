@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Employees receive 20 days of annual leave per year.\n\nEmployees receive 10 days of sick leave per year.",
+    "metadata": {
+      "source": "leave-policy.txt",
+      "type": "text/plain",
+      "chunkNumber": 1,
+      "tokenCount": 22,
+      "exceedsLimit": false
+    }
+  },
+  {
+    "content": "Annual leave requests should be submitted at least 7 days in advance.\n\nUnused annual leave may be carried forward according to company rules.",
+    "metadata": {
+      "source": "leave-policy.txt",
+      "type": "text/plain",
+      "chunkNumber": 2,
+      "tokenCount": 26,
+      "exceedsLimit": false
+    }
+  },
+  {
+    "content": "Employees may carry forward up to 5 unused annual leave days.\r\nThis applies only when their manager approves the request.",
+    "metadata": {
+      "source": "leave-policy.txt",
+      "type": "text/plain",
+      "chunkNumber": 3,
+      "tokenCount": 23,
+      "exceedsLimit": false
+    }
+  }
+]
