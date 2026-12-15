@@ -1,0 +1,30 @@
+{
+  "order": 7,
+  "id": "ad-studio",
+  "title": "AI Video Storyboard & Ad Studio",
+  "category": "Media",
+  "org": "EY · FMCG client · Vertex AI",
+  "summary": "Text description in, complete advertising video out, for YouTube and TV campaigns.",
+  "metric": {
+    "value": "4",
+    "label": "generative models"
+  },
+  "bullets": [
+    "Turns text descriptions into complete ad videos with Imagen (storyboards), Veo (motion video), Chirp (voiceover) and Lyria (music) on Vertex AI, exported through a web interface.",
+    "Provisioned with Terraform (Cloud Run, Artifact Registry, Cloud Storage with IAM, Firestore with indexes, service accounts) and containerized Next.js app deployed via scripted build.",
+    "NextAuth sign-in and middleware, per-user storage in Firestore and signed URLs for media; long-running generation handled with exponential backoff and jitter retries."
+  ],
+  "stack": [
+    "Vertex AI",
+    "Next.js",
+    "Docker",
+    "Terraform",
+    "Firestore"
+  ],
+  "images": [
+    "project-ad-studio-1.png",
+    "project-ad-studio-2.png"
+  ],
+  "from": "#f472b6",
+  "to": "#8b5cf6"
+}

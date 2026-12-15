@@ -1,0 +1,32 @@
+{
+  "order": 8,
+  "id": "robot-arm",
+  "title": "Agentic Voice-Controlled Robot Arm",
+  "category": "Robotics",
+  "org": "Personal project · AWS Community Day Bengaluru 2026",
+  "summary": "Speak a command; a Strands agent plans the pick-and-place and the arm does it.",
+  "metric": {
+    "value": "10",
+    "label": "trial benchmark"
+  },
+  "bullets": [
+    "Raspberry Pi robotic arm: a Strands Agent on Bedrock Claude Haiku 4.5 plans pick-and-place commands via custom @tool functions, converted to G-code for an Arduino Mega running Marlin firmware.",
+    "Inverse kinematics (IKPy) to overcome Marlin's 4-axis limit, dual-camera vision with homography calibration, ToF and force-sensor feedback.",
+    "SIM mode with a MuJoCo digital twin (URDF) to run without hardware, plus a pytest suite, a 10-trial benchmark with LLM-judge evaluation, and systemd auto-start."
+  ],
+  "stack": [
+    "Raspberry Pi",
+    "Arduino",
+    "OpenCV",
+    "Python",
+    "MuJoCo"
+  ],
+  "images": [
+    "project-robot-arm-1.jpg",
+    "project-robot-arm-2.jpg",
+    "project-robot-arm-3.jpg"
+  ],
+  "video": "project-robotic-arm.mp4",
+  "from": "#a3e635",
+  "to": "#22d3ee"
+}

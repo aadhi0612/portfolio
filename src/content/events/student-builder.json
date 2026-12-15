@@ -1,0 +1,16 @@
+{
+  "order": 4,
+  "id": "student-builder",
+  "title": "AWS Student Builder Group Launch",
+  "kind": "Workshop",
+  "when": "Mailam Engineering College",
+  "summary": "Chief Guest for 400+ students; led an AWS Kickstart workshop at Amrita Vishwa Vidyapeetham.",
+  "details": [
+    "Chief Guest at the AWS Student Builder Group launch at Mailam Engineering College (400+ students).",
+    "Led the AWS Kickstart workshop at Amrita Vishwa Vidyapeetham, Chennai."
+  ],
+  "images": [
+    "event-student-builder-1.jpg",
+    "event-student-builder-2.jpg"
+  ]
+}

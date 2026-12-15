@@ -1,0 +1,14 @@
+{
+  "order": 3,
+  "id": "community-builder",
+  "title": "AWS Community Builder",
+  "kind": "Community",
+  "when": "AI Engineer category",
+  "summary": "Recognized AWS Community Builder in the AI Engineering category.",
+  "details": [
+    "Shares knowledge on AI and cloud with the global AWS community through talks, content and open source."
+  ],
+  "images": [
+    "event-community-builder-1.png"
+  ]
+}

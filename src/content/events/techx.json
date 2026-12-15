@@ -1,0 +1,18 @@
+{
+  "order": 0,
+  "id": "techx",
+  "title": "TechX Conf 2024",
+  "kind": "Speaker",
+  "when": "2024",
+  "summary": "Spoke to 5000+ professionals at Asia's largest AI & Cloud conference.",
+  "details": [
+    "Topic: scalable deployment of NVIDIA NIM with Amazon EKS.",
+    "Audience: 5000+ AI and cloud professionals."
+  ],
+  "images": [
+    "event-techx-1.jpg",
+    "event-techx-3.jpg",
+    "event-techx-4.jpg",
+    "event-techx-2.jpg"
+  ]
+}

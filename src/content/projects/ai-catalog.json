@@ -1,0 +1,31 @@
+{
+  "order": 6,
+  "id": "ai-catalog",
+  "title": "AI Catalog & Agent Governance",
+  "category": "Cloud",
+  "org": "EY · React 19 · Fastify",
+  "summary": "Discover, classify by autonomy level and monitor every agent, tool and MCP server.",
+  "metric": {
+    "value": "RAGAS",
+    "label": "eval scores tracked"
+  },
+  "bullets": [
+    "Platform to discover, classify by autonomy level and monitor AI agents, tools and MCP servers (React 19, Fastify, PostgreSQL, Drizzle ORM).",
+    "Observability for token usage, latency and RAGAS evaluation scores, with OpenTelemetry tracing for agent and tool calls.",
+    "Multi-agent workflows with Google ADK, LangChain, LangGraph and Strands Agents across GCP, AWS and Azure, including an Azure enterprise copilot (Azure OpenAI, AI Search, Durable Functions, Redis semantic cache, Cosmos DB memory) integrating 8 MCP connectors (Slack, Jira, Zendesk, Confluence, SharePoint, SQL, Cosmos DB, AI Search)."
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "PostgreSQL",
+    "OpenTelemetry",
+    "LangGraph",
+    "Azure"
+  ],
+  "images": [
+    "project-ai-catalog-1.png",
+    "project-ai-catalog-2.png"
+  ],
+  "from": "#fbbf24",
+  "to": "#f97316"
+}

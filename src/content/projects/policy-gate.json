@@ -1,0 +1,30 @@
+{
+  "order": 1,
+  "id": "policy-gate",
+  "title": "Policy Gate & Human-in-the-Loop",
+  "category": "Safety",
+  "org": "Bedrock Guardrails · Step Functions",
+  "summary": "Every draft routes to exactly one path: VALID to approval, or REVIEW to a human.",
+  "metric": {
+    "value": "1",
+    "label": "review mechanism"
+  },
+  "bullets": [
+    "Policy-verification gate using Bedrock Guardrails and Automated Reasoning checks (suitability, fee limit, citation present) against versioned policy packs stored as data. Ambiguous drafts default to REVIEW.",
+    "Human-in-the-loop with Step Functions task-token callbacks, SNS reviewer notification and exactly-once resumption, one mechanism for both policy-check and integration items.",
+    "Auditable decision records: append-only audit log, examiner-ready evidence packages and citation-backed responses published as events with DLQ-backed delivery.",
+    "Separate rule-authoring service (draft, review, publish, immutable versioned rule packs) so rule changes need no agent redeploy."
+  ],
+  "stack": [
+    "Bedrock Guardrails",
+    "Step Functions",
+    "SNS",
+    "EventBridge",
+    "DynamoDB"
+  ],
+  "images": [
+    "project-policy-gate-1.png"
+  ],
+  "from": "#a78bfa",
+  "to": "#ec4899"
+}

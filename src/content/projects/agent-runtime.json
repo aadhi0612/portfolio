@@ -1,0 +1,32 @@
+{
+  "order": 0,
+  "id": "agent-runtime",
+  "title": "Planner-led Multi-Agent Runtime",
+  "category": "Agents",
+  "org": "Amazon Bedrock AgentCore",
+  "summary": "A planner that picks among 5 specialist agents and only calls Gateway-approved tools.",
+  "metric": {
+    "value": "5",
+    "label": "specialist agents"
+  },
+  "bullets": [
+    "Planner selects among 5 specialist agents (Advisor, Investor, Reconciliation, Compliance, Knowledge), grounds them with hybrid retrieval, and invokes each via AgentCore Runtime and Identity.",
+    "Produces a cited draft that is never shown to users directly.",
+    "Versioned Skill registry (\"Agent Crew\"): reusable workflow templates tenants clone and customize in an Agent Builder UI. The planner matches and parameterizes a Skill, falling back to unguided planning so the catalog never blocks a query.",
+    "AgentCore Memory with session context, opt-in long-term memory by tenant policy, and per-entity cross-run history recalled by a context agent.",
+    "Strands Agents SDK patterns: single, tool-enabled, local Ollama, A2A coordinator-to-specialist, and swarm."
+  ],
+  "stack": [
+    "AWS Bedrock",
+    "AgentCore",
+    "Strands Agents",
+    "Python",
+    "Ollama"
+  ],
+  "images": [
+    "project-agent-runtime-1.jpg",
+    "project-agent-runtime-2.jpg"
+  ],
+  "from": "#22d3ee",
+  "to": "#6366f1"
+}

@@ -1,0 +1,30 @@
+{
+  "order": 3,
+  "id": "healthcare",
+  "title": "Safety-First Healthcare Agents",
+  "category": "Safety",
+  "org": "Reference architecture",
+  "summary": "Six specialist agents with defense in depth: deterministic policy beats model judgment.",
+  "metric": {
+    "value": "6",
+    "label": "specialist agents"
+  },
+  "bullets": [
+    "Orchestrator in explicit Python control flow calling 6 specialist Strands agents (context, document-field extraction, evidence retrieval, safety verification, care coordination, escalation), each returning Pydantic structured output with source evidence and a confidence score.",
+    "A deterministic policy engine hard-blocks medication changes and medical advice; the safety agent may escalate but never relax it. The escalation agent has no tool beyond human approval.",
+    "Evidence agent returns EVIDENCE_NOT_FOUND instead of fabricating citations; Bedrock Guardrails sit on untrusted document content.",
+    "Every agent step persisted to DynamoDB; served via FastAPI on Lambda with Cognito JWT; auto-approve and stop-for-human paths verified end to end on live AWS."
+  ],
+  "stack": [
+    "Strands Agents",
+    "FastAPI",
+    "Pydantic",
+    "DynamoDB",
+    "Cognito"
+  ],
+  "images": [
+    "project-healthcare-1.png"
+  ],
+  "from": "#f472b6",
+  "to": "#f59e0b"
+}

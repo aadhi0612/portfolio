@@ -1,0 +1,31 @@
+{
+  "order": 9,
+  "id": "saas",
+  "title": "Multi-Tenant AI SaaS Platform",
+  "category": "Cloud",
+  "org": "AWS CDK · AppSync · Marketplace",
+  "summary": "9 bounded-context services with an AWS Marketplace tenant lifecycle.",
+  "metric": {
+    "value": "9",
+    "label": "bounded contexts"
+  },
+  "bullets": [
+    "9 bounded-context services with a registered contract register (sync APIs and at-least-once events on EventBridge), shared AWS CDK infrastructure with KMS, WAF, CloudTrail and X-Ray.",
+    "React Cloudscape UI over an AppSync GraphQL boundary with 4 persona workspaces and Cognito federation.",
+    "AWS Marketplace tenant lifecycle: ResolveCustomer registration, agreements, entitlements recomputed on every change, idempotent provisioning and offboarding, and usage metering.",
+    "AI-DLC spec-driven development with ADRs and KB-Delta reconciliation across repositories."
+  ],
+  "stack": [
+    "AWS CDK",
+    "AppSync",
+    "GraphQL",
+    "EventBridge",
+    "React",
+    "Cognito"
+  ],
+  "images": [
+    "project-saas-1.png"
+  ],
+  "from": "#2dd4bf",
+  "to": "#3b82f6"
+}

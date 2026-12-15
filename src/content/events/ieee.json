@@ -1,0 +1,16 @@
+{
+  "order": 5,
+  "id": "ieee",
+  "title": "IEEE Publications",
+  "kind": "Publication",
+  "when": "Co-author",
+  "summary": "Household robotics paper and Autonomous Agentic Edge Operating System.",
+  "details": [
+    "IEEE PDCR: Household robotics paper (co-author).",
+    "Autonomous Agentic Edge Operating System (co-author)."
+  ],
+  "images": [
+    "event-ieee-1.png",
+    "event-ieee-2.png"
+  ]
+}

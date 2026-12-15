@@ -1,0 +1,32 @@
+{
+  "order": 2,
+  "id": "mcp-servers",
+  "title": "Custom MCP Servers & Tool Registry",
+  "category": "MCP",
+  "org": "FastMCP · AgentCore Gateway",
+  "summary": "Typed MCP tools for market data, WhatsApp and discovery, secured with allowlists and hooks.",
+  "metric": {
+    "value": "13",
+    "label": "custom Strands tools"
+  },
+  "bullets": [
+    "Custom MCP servers (FastMCP, Python MCP SDK) with typed tools for real-time stock prices, portfolio performance, news and exchange-announcement summaries, WhatsApp messaging and subscription lookup.",
+    "A discovery server for vector-store search, config lookup and validation, and GitHub README fetch.",
+    "13 custom Strands tools in a single registry that auto-generates each AgentCore Gateway inputSchema, with configurable transport resolving to local functions or MCP-backed proxies.",
+    "Audit, PII-masking, security and metrics hooks carry identity and authorization context; per-agent allowlists and Gateway-only access mean even a successful prompt injection reaches only pre-validated tools.",
+    "Tools deployed as AWS Lambda targets behind API Gateway and AgentCore Gateway; WhatsApp OTP-login assistant with 3 subscription tiers (5, 25 and 100 stocks)."
+  ],
+  "stack": [
+    "FastMCP",
+    "Python",
+    "AWS Lambda",
+    "API Gateway",
+    "AgentCore"
+  ],
+  "images": [
+    "project-mcp-1.png",
+    "project-mcp-2.png"
+  ],
+  "from": "#34d399",
+  "to": "#22d3ee"
+}

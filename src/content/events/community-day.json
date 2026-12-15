@@ -1,0 +1,17 @@
+{
+  "order": 1,
+  "id": "community-day",
+  "title": "AWS Community Day Bengaluru 2026",
+  "kind": "Speaker",
+  "when": "2026",
+  "summary": "Live demo of a voice-powered AI agent controlling a robot arm.",
+  "details": [
+    "Talk: voice-powered AI agents with AWS Strands.",
+    "Demoed the agentic voice-controlled robot arm: Strands agent on Bedrock Claude Haiku 4.5 driving Raspberry Pi hardware."
+  ],
+  "images": [
+    "event-community-day-1.jpg",
+    "event-community-day-2.jpg",
+    "event-community-day-3.jpg"
+  ]
+}

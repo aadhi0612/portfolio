@@ -1,0 +1,30 @@
+{
+  "order": 5,
+  "id": "genai-platform",
+  "title": "GenAI Foundation Platform",
+  "category": "Cloud",
+  "org": "EY · Global FMCG client · GCP",
+  "summary": "One API for model selection, RAG, vector storage, prompts and evaluation on Vertex AI.",
+  "metric": {
+    "value": "13",
+    "label": "Terraform modules"
+  },
+  "bullets": [
+    "Architected a centralized GenAI platform on GCP (Vertex AI): a single API for model selection, RAG knowledge-base embeddings, vector DB storage, prompt management and model evaluation, shipped through Cloud Build CI/CD as independent microservices.",
+    "Terraform IaC with 13 reusable modules (IAM, Cloud Run, Cloud SQL, BigQuery, Composer, Artifact Registry, Databricks, custom roles) driven by a unified Azure DevOps pipeline that turns a JSON request into a validated, deployed GCP environment.",
+    "Apigee API proxies exposing Gemini models, and LLM cost dashboards (Flask, Cloud Run, BigQuery billing export) attributing spend per API key, service account, project and owner across 21+ API keys and 6 projects."
+  ],
+  "stack": [
+    "GCP",
+    "Vertex AI",
+    "Terraform",
+    "Apigee",
+    "BigQuery",
+    "Cloud Run"
+  ],
+  "images": [
+    "project-genai-platform-1.png"
+  ],
+  "from": "#60a5fa",
+  "to": "#22d3ee"
+}

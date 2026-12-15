@@ -1,0 +1,30 @@
+{
+  "order": 4,
+  "id": "graphrag",
+  "title": "Document Intelligence & GraphRAG",
+  "category": "RAG",
+  "org": "Neptune · OpenSearch · Bedrock",
+  "summary": "From raw documents to a composed retrieval API with facts, citations and reasoning path.",
+  "metric": {
+    "value": "3",
+    "label": "evidence channels"
+  },
+  "bullets": [
+    "Evidence pipeline: content-hash dedupe, Step Functions orchestrating Bedrock Data Automation with Textract fallback and DLQ, Comprehend PII redaction, and provenance-tagged Evidence Units from advisor uploads, custodian batch feeds and live API records.",
+    "Versioned ontology stored as data, Bedrock entity and relationship extraction, canonical entity resolution.",
+    "Amazon Neptune knowledge graph with Neptune Analytics GraphRAG plus an OpenSearch Serverless vector index using Bedrock embeddings.",
+    "Merged into one composed retrieval API returning facts, citations, reasoning path and access-filtered context."
+  ],
+  "stack": [
+    "Amazon Neptune",
+    "OpenSearch",
+    "Bedrock",
+    "Textract",
+    "Step Functions"
+  ],
+  "images": [
+    "project-graphrag-1.png"
+  ],
+  "from": "#38bdf8",
+  "to": "#a78bfa"
+}
