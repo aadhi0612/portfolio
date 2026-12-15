@@ -60,11 +60,21 @@ fi
 # 4. Public function URL with response streaming. CORS is handled in the handler, not here.
 if ! aws lambda get-function-url-config --function-name "$FN" >/dev/null 2>&1; then
   aws lambda create-function-url-config --function-name "$FN" --auth-type NONE --invoke-mode RESPONSE_STREAM >/dev/null
-  aws lambda add-permission --function-name "$FN" --statement-id FunctionURLAllowPublicAccess \
-    --action lambda:InvokeFunctionUrl --principal '*' --function-url-auth-type NONE >/dev/null
-  aws lambda add-permission --function-name "$FN" --statement-id FunctionURLAllowInvokeFunction \
-    --action lambda:InvokeFunction --principal '*' --invoked-via-function-url >/dev/null
 fi
+# Resource policy for public function-URL access (both statements are required since Oct 2025).
+FN_ARN=$(aws lambda get-function --function-name "$FN" --query Configuration.FunctionArn --output text)
+cat > "$TMP/fn-policy.json" <<JSON
+{"Version":"2012-10-17","Statement":[
+ {"Sid":"FunctionURLAllowPublicAccess","Effect":"Allow","Principal":"*","Action":"lambda:InvokeFunctionUrl","Resource":"$FN_ARN","Condition":{"StringEquals":{"lambda:FunctionUrlAuthType":"NONE"}}},
+ {"Sid":"FunctionURLAllowInvokeFunction","Effect":"Allow","Principal":"*","Action":"lambda:InvokeFunction","Resource":"$FN_ARN","Condition":{"Bool":{"lambda:InvokedViaFunctionUrl":"true"}}}
+]}
+JSON
+# (the installed AWS CLI lacks put-resource-policy, so use boto3)
+python3 - "$FN_ARN" "$TMP/fn-policy.json" <<'PY'
+import sys, boto3
+arn, path = sys.argv[1], sys.argv[2]
+boto3.client("lambda", region_name="us-east-1").put_resource_policy(ResourceArn=arn, Policy=open(path).read())
+PY
 
 # 5. Cost guard: cap concurrency (may fail on accounts with a low concurrency quota)
 aws lambda put-function-concurrency --function-name "$FN" --reserved-concurrent-executions 5 >/dev/null \
