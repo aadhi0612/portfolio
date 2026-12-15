@@ -85,7 +85,7 @@ export default function Terminal() {
       }
 
       try {
-        const response = await fetch("/api/ask", {
+        const response = await fetch(import.meta.env.VITE_CHAT_URL ?? "/api/ask", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
