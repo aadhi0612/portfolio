@@ -1,0 +1,12 @@
+{
+  "id": "r7200841716239667200",
+  "date": "2024-05-27T12:54:10Z",
+  "title": "Can we mix the concepts of Multihead-Attentions and Mixture-of-Experts together into one Attention layer? You",
+  "kind": "repost",
+  "author": "",
+  "text": "Can we mix the concepts of Multihead-Attentions and Mixture-of-Experts together into one Attention layer? You bet we can!\n\nMany multihead attention layer implementations are now sparse, meaning that we don't use all the Keys and Values in the computation of the resulting hidden states. This leads to sub-quadratic time complexity if you are careful in the way you select the Keys and Values. Typically, we use a heuristic approach to select those, but what about we let the model decide what are the best to select?\n\nIf you think about the Mixture-of-Expert architecture, the model uses a gate to learn what the best experts to use for each token. So we could do the same for the multihead-attention, but in that situation, the \"experts\" are the Keys and Values.\n\nIn that code, the gate maps from `hidden_size` to `num_heads`, so the `gate_score` has a dimension of (batch_size, seq_length, num_heads). If we decide that we want only the top 10% best keys and values, we can just look at that tensor to find the top 10% highest numbers. The `torch.topk` gives exactly that, and we can now `gather` the top Keys and Values. Note that this is done per head, which means that each head will choose different Keys and Values, and the learning remains quite heterogeneous.\n\nThe typical time complexity of an Attention layer is O(seq_length^2 * hidden_size), but here it is O(seq_length * K * hidden_size) where K is the number of Keys and Values selected for the computation.\n\nShould I call that the Gated-Multihead-Attention layer or the MoE-Multihead-Attention layer?",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7200841716239667200",
+  "images": [
+    "posts/r7200841716239667200-1.jpg"
+  ]
+}

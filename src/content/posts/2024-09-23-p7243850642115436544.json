@@ -5,5 +5,7 @@
   "kind": "event",
   "text": "🌟 Feeling Grateful and Excited! 🎉\n\nA big thank you to everyone who contributed to the success of our inaugural CNCF Coimbatore Community in-person meetup in Coimbatore! With over 70+ attendees, it was an incredible gathering! 🙌\n\n✨ Special appreciation goes to our fantastic speakers:\n\nChidambaram K & Chandra Mohan S for their insightful session on Platform Engineering with Backstage & Crossplane, showcasing ways to streamline developer portals and manage multi-cloud infrastructures. ☁️\n\nSivasubramanian Bagavathiappan for his engaging talk on Scaling without Limits: The Serverless Way, demonstrating how serverless solutions facilitate effortless scaling with minimal infrastructure management. 🚀\n\nSelvaraj Kuppusamy for his presentation on Implementing Delivery Strategies with Argo CD and Kubernetes, highlighting how to automate Kubernetes deployments using GitOps principles for greater speed and reliability. ⚙️\n\n🎉 A huge shout-out to Presidio for sponsoring this event!\n\nI also want to thank my amazing co-organizers Menaka Karichiyappakumar, Kavinraja Ganesan.\n\nLet’s keep building and nurturing our cloud-native community together! 💪\nCloud Native Computing Foundation (CNCF) Audra Montenegro\n#CNCF #CommunityMeetup #Coimbatore #CloudNative",
   "url": "https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7243850642115436544",
-  "images": []
+  "images": [
+    "posts/p7243850642115436544-1.jpg"
+  ]
 }

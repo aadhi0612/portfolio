@@ -1,0 +1,12 @@
+{
+  "id": "r7190675904228913153",
+  "date": "2024-04-29T11:38:51Z",
+  "title": "Docker Image size 500 MB --> 80 MB ⚡",
+  "kind": "repost",
+  "author": "",
+  "text": "Docker Image size 500 MB --> 80 MB ⚡\n\nHere is how.\n\nSlimToolkit is a open source tool that helps to optimize Docker images by removing unnecessary layers and files.\n\nSlimToolkit does this by analyzing the Docker image and identifying the unwanted layers and files that will not affect the image’s ability to run properly even if they are not included in the image.\n\nThe SlimToolkit can reduce the image size by up to 30% of the image size\n\nThe image size may be reduced even more for applications run on compiled languages such as C, C++, Java, etc.\n\nWant to dive deeper?\n\nOur detailed blog by Aswin dives into optimizing Python and Java Docker images with practical examples.\n\n𝗦𝗹𝗶𝗺𝘁𝗼𝗼𝗹𝗸𝗶𝘁 𝗕𝗹𝗼𝗴: https://lnkd.in/g4bJeGFn\n\nHow do you optimize your docker images?\n\n⬇️ Discuss in the comments below! ⬇️\n\nIf you liked this post.\n\n♻️ Repost and share with the DevOps community.\n\n#devops #docker",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7190675904228913153",
+  "images": [
+    "posts/r7190675904228913153-1.jpg"
+  ]
+}

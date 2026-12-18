@@ -1,0 +1,12 @@
+{
+  "id": "r7214508712688779265",
+  "date": "2024-07-04T06:01:56Z",
+  "title": "You can now deploy an LLM with one line of code!",
+  "kind": "repost",
+  "author": "",
+  "text": "You can now deploy an LLM with one line of code!\n\nThere are 3 common ways to deploy LLMs:\n- Using a serverless service like AWS Bedrock or Replicate, where we pay by the token.\n- On the edge, using accelerations like WebGPU if users are willing to get their RAM crushed by the LLM memory footprint.\n- Or by using a dedicated GPU machine\n\nDeploying on a dedicated GPU machine is much more difficult than using a managed service like Bedrock, and it is potentially much more expensive, depending on your application. You will not get away with a simple API like FastAPI, as LLM applications tend to be a beast on their own in the ML world.\n\nWhen deploying LLMs, there is a lot more to implement than just the model! We need to implement the text generation layer to provide sampling or beam search generation strategies. We potentially need to implement a streaming logic to display text fast on the client. We need to implement continuous batching to handle multiple requests at once and beam search generation. We need to implement a KV-caching logic like the Paged-Attention to handle fast decoding.\n\nI would always avoid taking the route of using a dedicated GPU machine before I understood what vLLM (https://docs.vllm.ai/) had to offer! vLLM is an open-source project that came out of the Paged Attention work developed by UC Berkeley, Stanford, and UCSD (https://lnkd.in/gEsePHQx). It implements all the complexities related to deploying LLMs, and it makes it as easy as writing one line of code! If you are deploying on a dedicated machine, I really think vLLM is the only way to go!",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7214508712688779265",
+  "images": [
+    "posts/r7214508712688779265-1.jpg"
+  ]
+}

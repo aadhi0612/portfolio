@@ -1,0 +1,12 @@
+{
+  "id": "r7197099451532861440",
+  "date": "2024-05-17T05:03:44Z",
+  "title": "Here is how you can create a Multihead Self-Attention Layer that attends to ALL the tokens in less than O(N^2)",
+  "kind": "repost",
+  "author": "",
+  "text": "Here is how you can create a Multihead Self-Attention Layer that attends to ALL the tokens in less than O(N^2) time complexity!\n\nThe trick is instead of having each of the heads of the multihead attention attending all the tokens, we distribute them equally among all the heads.\n\nIn the following implementation, we create the Keys, Queries, and Values as usual, but we have to sample the Keys and Queries in such a way that each head is a sparse attention mechanism. However, I make sure that each token goes exactly through ONE head, such all the tokens participate in the computation of the attention. This is done by using `torch.randperm`, `torch.gather`, and by reshaping the tensors correctly. The rest of the implementation is the typical multi-head attention mechanism.\n\nThe typical time complexity is O(seq_length^2 * hidden_size), but here, the time complexity is O(seq_length^2 * hidden_size / num_heads)! The following implementation allows for more heterogeneous learning in each of the heads and most likely helps to regularize the training. Something to try!\n\n--\n👉 Don't forget to subscribe to my ML newsletter: https://lnkd.in/g4iKyRmS\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7197099451532861440",
+  "images": [
+    "posts/r7197099451532861440-1.jpg"
+  ]
+}

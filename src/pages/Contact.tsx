@@ -19,7 +19,7 @@ export default function Contact() {
   const channels = [
     { k: "Email", v: profile.email, href: `mailto:${profile.email}` },
     { k: "Phone", v: profile.phone, href: `tel:${profile.phone.replace(/\s/g, "")}` },
-    ...profile.socials.map((s) => ({ k: s.label, v: s.href.replace("https://", ""), href: s.href })),
+    ...profile.socials.filter((s) => s.label !== "Website").map((s) => ({ k: s.label, v: s.href.replace("https://", ""), href: s.href })),
   ];
 
   return (

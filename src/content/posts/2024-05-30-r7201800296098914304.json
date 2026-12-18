@@ -1,0 +1,12 @@
+{
+  "id": "r7201800296098914304",
+  "date": "2024-05-30T04:23:13Z",
+  "title": "The Attention Mechanism didn't start with Transformers! It was designed to alleviate typical weaknesses relate",
+  "kind": "repost",
+  "author": "",
+  "text": "The Attention Mechanism didn't start with Transformers! It was designed to alleviate typical weaknesses related to RNN. The idea was to be able to predict the next word in a sentence by taking into account the signal of all the words in the input sentence.\n\nIt was proposed in 2014 by Bahdanau and later improved by Luong in 2015, and it solved some concerns that were seen in the RNN encoder-decoder architecture. Recurring networks generate two types of output vectors: the output vectors at the last layer for each of the input words and the hidden states at the last time step for each layer in the recurring network. Because we may want to generate an output sequence that has a different size than the input sequence, it was considered a better idea to use the hidden states from the encoder encoding the input sequence that would be independent of the input sequence size. This tensor would be used as input to the decoder that was used to decode the output sequence. The hidden states are a tensor representation of the input sequence, but they lose the information related to the different words and their order.\n\nThe Attention mechanism was just a way to use the output vectors instead that were dependent on the input sequence size and provide more refined information about the input sequence.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7201800296098914304",
+  "images": [
+    "posts/r7201800296098914304-1.jpg"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "r7148294433480818688",
+  "date": "2024-01-03T12:50:01Z",
+  "title": "My favorite part of Machine Learning is Machine Learning System Design! How do we go from the idea of a produc",
+  "kind": "repost",
+  "author": "",
+  "text": "My favorite part of Machine Learning is Machine Learning System Design! How do we go from the idea of a product to the different technical requirements that lead to viable machine-learning solutions? I often do it for fun: \"How would I design this or that?\".\n\nWhen I interviewed at Meta, I went through their ML system design interview, and I really enjoyed it. I think it is the most efficient to assess a candidate for ML. Probing someone's ability to reframe a business problem into a Machine Learning solution. They asked me \"how to design the Facebook friends suggestion feature.\n\nWhen I construct a design for an ML solution, I tend to always follow the same playbook:\n\n- What is the Machine Learning problem?\n- What are the business metrics?\n- What are the online metrics?\n- What are the architectural components?\n- How do we get the training data?\n- What are the offline metrics?\n- What are the features?\n- What is the model?\n\nThe idea is to establish multiple potential options that we can explore further down the line. A junior ML engineer would start to think about the ML model to design a solution, whereas a senior ML engineer would think about everything but the specific algorithm that will be used for inference. The model is really the least important piece when it comes to building a viable ML solution.\n#machinelearning #datascience #artificialintelligence\n\n--\n👉 Learn more Machine Learning on my website: https://learn.TheAiEdge.io\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7148294433480818688",
+  "images": [
+    "posts/r7148294433480818688-1.jpg"
+  ]
+}

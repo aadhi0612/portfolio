@@ -1,0 +1,12 @@
+{
+  "id": "r7260541552312164352",
+  "date": "2024-11-08T06:40:00Z",
+  "title": "Secure and Scalable LLAMA Model Deployment in High-Regulation Environments with AWS EKS and NVIDIA NIM",
+  "kind": "repost",
+  "author": "",
+  "text": "🌐 Secure and Scalable LLAMA Model Deployment in High-Regulation Environments with AWS EKS and NVIDIA NIM 🌐\n\nJoin Ayyanar Jeyakrishnan (AJ) from Wells Fargo as he presents a detailed guide to deploying LLAMA models in regulated industries using Amazon EKS and NVIDIA NIM. This session will focus on building a compliant, scalable infrastructure that meets strict security and performance requirements. Learn how to tackle deployment challenges like GPU access, node initialization, and Karpenter autoscaling, all while ensuring compliance. The session includes a live demo of deploying LLAMA on a secure AWS EKS cluster, showing best practices for observability, logging, and scalability.\n\nRegister Now: https://techxconf.com\n\n#TechXConf #AWS #EKS #LLAMA #GenerativeAI #NVIDIA #HighRegulationAI #TechXConf2024",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7260541552312164352",
+  "images": [
+    "posts/r7260541552312164352-1.jpg"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "r7333055593508741121",
+  "date": "2025-05-27T09:04:55Z",
+  "title": "Day 2 - Serverless Observability with AWS Distro for OpenTelemetry (ADOT) [Hands-on workshop at Amazon, Ben",
+  "kind": "repost",
+  "author": "",
+  "text": "🔹 Day 2 - Serverless Observability with AWS Distro for OpenTelemetry (ADOT) [Hands-on workshop at Amazon, Bengaluru]🔹\n\n🚀  Deployed a serverless API and explored how Observability integrates with Amazon CloudWatch\n✅ Instrumented AWS Lambda functions using AWS Distro for OpenTelemetry (ADOT)\n📊  Integrated a AWS account to New Relic and established metric streaming\n\nIt’s amazing to see how OpenTelemetry and ADOT empower developers to gain end-to-end visibility across distributed, serverless architectures with minimal effort.\n\nZameer Fouzan was an amazing host for guiding the attendees through these complex concepts with such clarity and enthusiasm. Your expertise and support made the session incredibly valuable! 🙌 and huge shoutout AWS User Group Bengaluru for conducting an amazing workshop.\n\nGlad to meet and collaborate with Vinoth PS and Manu Muraleedharan in the session.\n\nAyyanar Jeyakrishnan (AJ) Bhuvaneswari Subramani Jones Zachariah Noel N Avinash Dalvi Vivek Raja P S Aadhityaa SB Srushith R Ridhima Kapoor\n\n#AWS #Serverless #OpenTelemetry #ADOT #Observability #Monitoring #DevOps #Lambda #CloudWatch #Telemetry #AWSDistro #AWSBengaluru #NewRelic",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7333055593508741121",
+  "images": [
+    "posts/r7333055593508741121-1.jpg",
+    "posts/r7333055593508741121-2.jpg",
+    "posts/r7333055593508741121-3.jpg",
+    "posts/r7333055593508741121-4.jpg",
+    "posts/r7333055593508741121-5.jpg"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "r7304789597958410242",
+  "date": "2025-03-10T09:05:56Z",
+  "title": "The Essential RAG Developer's Stack",
+  "kind": "repost",
+  "author": "",
+  "text": "The Essential RAG Developer's Stack\n\n📥 Extraction\nPull structured and unstructured data from different sources\n\nWeb\n↳ Crawl4AI\n↳ FireCrawl\n↳ ScrapeGraph AI\n\nDocuments\n↳ Docling\n↳ Lama Parse\n↳ MegaParser\n↳ ExtractThinker\n\n🔪 Data Processing & Chunking\nProcess and segment documents for optimal retrieval\n\nText Splitting\n↳ Instructor\n↳ LlamaHub\n↳ unstructured.io\n\nChunking Strategies\n↳ Token-aware\n↳ Recursive\n↳ Semantic\n\n🔠 Text Embeddings\nConvert text into embeddings for similarity search\n\nOpen\n↳ BGE\n↳ Sbert\n↳ Nomic\n↳ Ollama\n\nClosed\n↳ Cohere\n↳ OpenAI\n↳ VoyageAI\n\n🔍 Query Understanding\nTransform queries for better retrieval precision\n↳ HyDE\n↳ Multi-query\n↳ Query expansion\n\n🔃 Retrieval Enhancement\nImprove relevance of retrieved documents\n\nRe-ranking\n↳ BGE Rerank\n↳ Cohere Rerank\n\nHybrid Search\n↳ DPR\n↳ ColBERT\n\nUnified Semantic Space\n↳ Superlinked\n\n🔢 Vector Databases\nSote and search vector embeddings\n↳ Milvus\n↳ Qdrant\n↳ Weaviate\n↳ Chroma\n↳ Pinecone\n\n🕸️ Knowledge Graphs\nStructure and connect information\n↳ Neo4j\n↳ Grakn\n↳ Wikibase\n\n🔌 Open LLMs Access\nEnable running open models locally\n↳ Groq\n↳ Ollama\n↳ Together AI\n↳ Hugging Face\n\n🤖 LLMs\nHandle generation using retrieved context\n\nOpen\n↳ Phi-4\n↳ Mistral\n↳ Qwen 2.5\n↳ Gemma 2\n↳ LLama 3.3\n\nClosed\n↳ AWS\n↳ Claude\n↳ Gemini\n↳ Cohere\n↳ OpenAI\n\n🛠️ Frameworks\nSimplify development so you don't have to build everything from scratch\n\n↳ LangChain\n↳ LlamaIndex Index\n↳ Haystack\n↳ NeuML TxtAI\n↳ Superlinked\n\n🔭 Observability\nMonitor and debug your RAG pipeline\n↳ Arize AI\n↳ WhyLabs\n↳ LangSmith\n\n🎛 Orchestration\n↳ Beam AI\n↳ Modal\n↳ Prefect Marvin\n↳ BentoML\n\n📈 Evaluation\nEvaluate RAG System performance\n↳ Ragas\n↳ Giskard\n↳ TruLens\n\nSave it, use it, and pass it along! ♻️\nDid I miss any must-have? 👇",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7304789597958410242",
+  "images": [
+    "posts/r7304789597958410242-1.jpg"
+  ]
+}

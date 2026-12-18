@@ -1,0 +1,12 @@
+{
+  "id": "r7362243306619105280",
+  "date": "2025-08-15T22:06:28Z",
+  "title": "LLM ≠ Generative AI ≠ AI Agents ≠ Agentic AI",
+  "kind": "repost",
+  "author": "",
+  "text": "LLM ≠ Generative AI ≠ AI Agents ≠ Agentic AI\n\nWe need to stop grouping them together.\n\nEach serves a different purpose, operates at a different level of complexity, and solves a different class of problems.\n\nHere’s the breakdown:\n\n🔹 LLM\nPredicts tokens based on patterns in data.\nNo memory. No intent. No task execution. Just input → output.\n\n🔹 Generative AI\nBuilds on LLMs to create text, code, images, etc.\nIt understands latent space and can generate novel content—but it still waits for instructions.\n\n🔹 AI Agents\nExecute predefined tasks.\nThey detect intent, call tools or APIs, and handle responses. They’re modular and functional—but not autonomous.\n\n🔹 Agentic AI\nOperates with goals, plans, context, and memory.\nIt reasons, adapts, calls sub-agents, monitors progress, and decides what to do next—without human instruction.\n\nThis isn’t just a progression of features.\n\nIt’s a shift in system design—from prediction to orchestration, from commands to autonomy.\n\nIf you're building with AI, clarity on where your system fits in this stack determines everything: architecture, tooling, risk, and value.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7362243306619105280",
+  "images": [
+    "posts/r7362243306619105280-1.jpg"
+  ]
+}

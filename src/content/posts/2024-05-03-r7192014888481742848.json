@@ -1,0 +1,12 @@
+{
+  "id": "r7192014888481742848",
+  "date": "2024-05-03T04:19:30Z",
+  "title": "Being able to encode text of any size into an embedding is one of the superpowers of LLMs! Do you remember whe",
+  "kind": "repost",
+  "author": "",
+  "text": "Being able to encode text of any size into an embedding is one of the superpowers of LLMs! Do you remember when Word2Vec was the best we could do?!\n\nTransformers are great candidates for projecting the text representation of a sentence into its latent space. The latent space is represented by vector representations of the text. This vector representation encodes the text into a shorter format. This text encoding can be used as input for other models or as an index for vector databases. A simple way to extract a text encoding is to pick one of the hidden states. Each of them captures a vector representation of the whole input sentence. Different pre-training tasks (language modeling, sentence classification, etc.) may lead to different vector representations that can be more or less useful depending on how they are used.\n\nIt is possible that the size of the hidden states is not adapted to the applications we may want to use the text encoding for, in which case, we want to resize the text encoding by using a linear layer to project the vectors onto the desired dimension. To train that projection layer, we need to plug a specific modeling head and fine-tune the model on the related learning task.\n\nIn the context of RAG, we want the text encoding a question to be similar to its answer. The text encodings described above will capture semantic similarity, but a question is not always semantically similar to its answer. We can enforce similarity in the vector representations of questions and their respective answers by using contrastive learning. The idea is to train the model such that the dot product (or the cosine similarity) computed on the questions and their related answers is ~1:\n\nVector(question) x Vector(answer) ~ 1\n\nTo do that, we need to construct a data set where pairs of related (Question, answer) are labeled 1 (similar) and 0 otherwise (dissimilar). We can train the model using contrastive learning where the weights are updated, such that the vector representations of the related (Question, answer) are similar.\n\n--\n👉 Checkout my free mini-course to find an ML job: https://lnkd.in/g_Dxx3vR\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7192014888481742848",
+  "images": [
+    "posts/r7192014888481742848-1.jpg"
+  ]
+}

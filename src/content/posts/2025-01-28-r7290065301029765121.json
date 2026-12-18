@@ -1,0 +1,12 @@
+{
+  "id": "r7290065301029765121",
+  "date": "2025-01-28T17:56:50Z",
+  "title": "RAG Is (almost) All You Need!",
+  "kind": "repost",
+  "author": "",
+  "text": "RAG Is (almost) All You Need!\n\nThis detailed posts series will help you to master RAG Techniques.\n\n2024 was the year of RAG and (almost) every single customer I’ve met, has built or is building use cases on top of RAG. I have no doubt 2025 will be the year of RAG + AI Agents!\n\nAny RAG solution requires, first to convert your data into embeddings, and then to store them on a specific data base for that purpose, aka vectorDB. Many solutions in the market but I really love what  the Weaviate folks have built. They are from the Netherlands 🇳🇱 and really, very good guys.\n\nWell, RAG is much more than just retrieving the top similar chunks from a vector DB to fulfill your question. Specially when managing documents at scale. For that purpose, these guys have shared this excellent resources on the topic:\n\n✔️ Vanilla RAG: https://lnkd.in/dPf3x92e\n✔️ Advanced RAG: https://lnkd.in/dPVa7enW\n✔️ Multi modal RAG: https://lnkd.in/dkBkJqEt\n✔️ Agentic RAG: https://lnkd.in/dtM9FMHA\n✔️ Overview on RAG evaluation\n\nIt includes extensive explanation and code implementations 🙌\n\n#ai #rag #genai #data #vectordb",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7290065301029765121",
+  "images": [
+    "posts/r7290065301029765121-1.jpg"
+  ]
+}

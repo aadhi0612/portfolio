@@ -1,0 +1,12 @@
+{
+  "id": "r7303100774685843456",
+  "date": "2025-03-05T17:15:09Z",
+  "title": "Breakdown of AI: Understanding the Core Domains",
+  "kind": "repost",
+  "author": "",
+  "text": "Breakdown of AI: Understanding the Core Domains\n\nArtificial Intelligence (AI) is a vast field encompassing multiple subdomains that power intelligent systems. Here’s a structured breakdown:\n\n1️⃣ Machine Learning (ML) – The backbone of AI, ML includes supervised, unsupervised, and reinforcement learning techniques. It involves feature engineering, model evaluation (accuracy, precision, recall), and optimization methods like transfer learning and bias-variance tradeoff.\n\n2️⃣ Deep Learning – A subset of ML focusing on neural networks (ANN, CNN, RNN, Transformers). Techniques like attention mechanisms, autoencoders, and backpropagation enable advanced AI capabilities, especially in vision and language tasks.\n\n3️⃣ Natural Language Processing (NLP) – AI's ability to understand and generate human language. It includes named entity recognition (NER), part-of-speech tagging, chatbots, text summarization, and large language models (LLMs) for conversational AI.\n\n4️⃣ Computer Vision – AI's ability to interpret images and videos, including object detection (YOLO, Faster R-CNN), image segmentation, face recognition, and anomaly detection in images.\n\n5️⃣ Image Processing – Techniques to enhance image quality and extract features, such as edge detection (Canny, Sobel), histogram equalization, noise reduction, and color space transformation.\n\n6️⃣ Linguistic Processing – Covers language structure, semantics, syntax parsing, and pragmatics to improve AI’s contextual understanding.\n\n[Explore more in the post]",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7303100774685843456",
+  "images": [
+    "posts/r7303100774685843456-1.jpg"
+  ]
+}

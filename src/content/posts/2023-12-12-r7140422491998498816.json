@@ -1,0 +1,12 @@
+{
+  "id": "r7140422491998498816",
+  "date": "2023-12-12T19:29:44Z",
+  "title": "What is the difference between Self-Attention and Cross-Attention? They are actually very similar! The self-at",
+  "kind": "repost",
+  "author": "",
+  "text": "What is the difference between Self-Attention and Cross-Attention? They are actually very similar! The self-attention computes the interactions between the different elements of an input sequence (for example, the different words in a sentence), and the cross-attention computes the interactions between the elements of 2 different input sequences (for example, how words in one sentence influence words of the next another sentence).\n\nBoth of those attentions can be computed by the same process. We have 3 matrices, Wk, Wq, and Wv, and they project the input vectors into Keys, Queries, and Values vectors. The self-attentions are computed by using the same input vectors, whereas the cross-attentions are computed by using vectors coming from 2 different sources. Those input vectors in the case of self-attention can be internal hidden states within a Transformer, for example, and they can be the encoder output and the internal hidden states of a decoder in the case of an encoder-decoder Transformer for the cross-attentions. For the cross-attentions, the encoder output gets projected as Keys and Values, whereas the decoder hidden states get projected as Queries.\n\nThen, the softmax transformation of the matrix multiplication between Keys and Queries creates the attentions, self, or cross depending on the input vectors. The output of the attention layer is just the matrix multiplication between the attention matrix and the Values vectors.\n#ArtificialIntelligence #MachineLearning #DataScience\n\n--\n👉 Checkout my website to learn more about it: https://TheAiEdge.io\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7140422491998498816",
+  "images": [
+    "posts/r7140422491998498816-1.jpg"
+  ]
+}

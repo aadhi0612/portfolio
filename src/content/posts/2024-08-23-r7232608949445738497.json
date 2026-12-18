@@ -1,0 +1,12 @@
+{
+  "id": "r7232608949445738497",
+  "date": "2024-08-23T04:45:48Z",
+  "title": "Quantizing is not enough when fine-tuning a model! Even in the lowest precisions, most of the memory is going",
+  "kind": "repost",
+  "author": "",
+  "text": "Quantizing is not enough when fine-tuning a model! Even in the lowest precisions, most of the memory is going to be taken by the optimizer state when training that model!\n\nOne great strategy that emerged recently is QLoRA. The idea is to apply LoRA adapters to quantized models. When the optimizer state is going to be computed, it is only going to be done on the adapter parameters instead of the whole model, and this will save a large amount of memory!\n\nThe parameters are converted from BFloat16 / Float16 to 4-bits normal float. This quantization strategy comes from the realization that trained model weights tend to be Normal distributed, and we can create quantization buckets using that fact. This allows the compression of the model parameters without too much information loss. When we quantize a model, we need to capture the quantization constants to be able to dequantize the model. We usually capture them in Float32 to avoid as much dequantization error as possible. To compress further the model, we perform a double quantization to quantize the quantization constants to Float8.\n\nDuring the forward pass, because the input tensors are in BFloat16 / Float16, we need to dequantize the quantized parameters to perform the operations. However, during the backward pass, the original weights do not contribute to the computations, and they can remain quantized.\n\n--\n👉 Don't forget to subscribe to my ML newsletter https://lnkd.in/g4iKyRmS\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7232608949445738497",
+  "images": [
+    "posts/r7232608949445738497-1.jpg"
+  ]
+}

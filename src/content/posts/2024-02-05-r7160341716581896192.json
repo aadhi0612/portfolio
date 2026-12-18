@@ -1,0 +1,12 @@
+{
+  "id": "r7160341716581896192",
+  "date": "2024-02-05T18:41:37Z",
+  "title": "Big news. The most powerful GPT competitor, Gemini Ultra, will be released on Wednesday. Google confirmed it.",
+  "kind": "repost",
+  "author": "",
+  "text": "Big news. The most powerful GPT competitor, Gemini Ultra, will be released on Wednesday. Google confirmed it. Ultra beats GPT-4 in 7 out of 8 benchmarks:\n\nHumanEval (Code)\nGemini Ultra: 74%\nGPT-4: 67%\n\nMMLU (General)\nGemini Ultra: 90%\nGPT-4: 86.4%\n\nGSM8K (Math)\nGemini Ultra: 94.4%\nGPT-4: 92%\n\nBig Bench (Reasoning)\nGemini Ultra: 83.6%\nGPT-4: 83.1%\n\nIt's also the first model to outperform human experts on MMLU.\n↓\nAre you technical? Check out https://AlphaSignal.ai to get a weekly summary of the latest models, repos and papers in AI. Read by 150,000+ engineers and researchers.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7160341716581896192",
+  "images": [
+    "posts/r7160341716581896192-1.jpg"
+  ]
+}

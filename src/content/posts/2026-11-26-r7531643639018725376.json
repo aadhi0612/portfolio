@@ -1,0 +1,12 @@
+{
+  "id": "r7531643639018725376",
+  "date": "2026-11-26T09:02:54Z",
+  "title": "Blog Alert - Voice-Controlled Intelligence Powered by AWS",
+  "kind": "repost",
+  "author": "Chandra Prakash Reddy",
+  "text": "🚨 𝗕𝗹𝗼𝗴 𝗔𝗹𝗲𝗿𝘁 - 𝗩𝗼𝗶𝗰𝗲-𝗖𝗼𝗻𝘁𝗿𝗼𝗹𝗹𝗲𝗱 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 𝗣𝗼𝘄𝗲𝗿𝗲𝗱 𝗯𝘆 𝗔𝗪𝗦 𝗦𝘁𝗿𝗮𝗻𝗱𝘀 𝗟𝗮𝗯𝘀 | 𝗔𝗪𝗦 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗗𝗮𝘆 𝗕𝗲𝗻𝗴𝗮𝗹𝘂𝗿𝘂 | 𝟭𝟭 𝗝𝘂𝗹𝘆 𝟮𝟬𝟮𝟲 🚨\n\nIf a chatbot makes something up, you can just click regenerate.\nBut what if an AI that controls a robotic arm starts making mistakes?\n\nYou don’t just get a strange sentence. The robot might actually crash into the table.\n\nIn this session, Aadhityaa SB demonstrated how #AmazonBedrock and AWS Strands Labs can control a 5-joint robotic arm with simple voice commands, all without creating safety risks.\n\nHere’s a sneak peak at what’s inside:\n\n✅ 𝐎𝐧𝐞 𝐁𝐫𝐚𝐢𝐧, 𝐅𝐢𝐯𝐞 𝐉𝐨𝐢𝐧𝐭𝐬: Why using a single AI agent is better than building one for each motor, and where LLM reasoning ends and deterministic Python begins.\n\n✅ 𝐂𝐥𝐨𝐮𝐝 𝐀𝐈 𝐌𝐞𝐞𝐭𝐬 𝟑𝐃-𝐏𝐫𝐢𝐧𝐭𝐞𝐫 𝐇𝐚𝐫𝐝𝐰𝐚𝐫𝐞: How affordable boards and reused G-code can take the place of costly industrial controllers.\n\n✅ 𝐓𝐡𝐞 𝐑𝐞𝐚𝐥-𝐖𝐨𝐫𝐥𝐝 𝐇𝐚𝐫𝐝𝐰𝐚𝐫𝐞 𝐃𝐞𝐭𝐨𝐮𝐫𝐬: A dead GPIO pin and a camera issue on Ubuntu nearly stopped the build, but some clever fixes saved the day.\n\n✅ 𝐓𝐡𝐞 𝐋𝐢𝐯𝐞 𝐏𝐫𝐨𝐭𝐨𝐭𝐲𝐩𝐞 𝐓𝐰𝐢𝐬𝐭: What happened on stage when a spoken command told the motor to do something impossible? It didn’t break; it actually explained why.\n\n𝐏𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐨𝐧:\n\n📖 𝐇𝐚𝐬𝐡𝐧𝐨𝐝𝐞: https://lnkd.in/dc9zPQJ7\n\n📖 𝐀𝐖𝐒 𝐁𝐮𝐢𝐥𝐝𝐞𝐫 𝐂𝐞𝐧𝐭𝐞𝐫: https://lnkd.in/dZ9w3Nu4\n\n📌 Note: This is the eighth session I attended from Track 1 at AWS Community Day Bengaluru 2026, and it was also my last session in this track. Thank you to everyone who has followed along with our learning journey. I hope this helps you build better on AWS. 🚀\n\n#AWS #AWSCommunity #ArtificialIntelligence #CloudComputing #AWSUserGroupBengaluru #ACDBLR26 #GenerativeAI #AgenticAI #StrandsAgents #Robotics #RaspberryPi",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7531643639018725376",
+  "images": [
+    "posts/r7531643639018725376-1.jpg"
+  ]
+}

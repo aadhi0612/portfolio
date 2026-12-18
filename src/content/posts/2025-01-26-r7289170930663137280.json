@@ -1,0 +1,12 @@
+{
+  "id": "r7289170930663137280",
+  "date": "2025-01-26T06:42:56Z",
+  "title": "BREAKING: OpenAI just dropped a research preview of their internet AI agent.",
+  "kind": "repost",
+  "author": "",
+  "text": "🚨 BREAKING: OpenAI just dropped a research preview of their internet AI agent.\n\nI was an early tester of the product and want to share my thoughts.\n\nLet’s break down what it is, my views, why it matters, and what to do/expect.\n\n↓ ↓ ↓\n\nWHAT: ChatGPT now lets you delegate internet tasks to it. You tell it what to do, and it will navigate the internet for you to get the answer and help take action—for example, you ask it to find you an Airbnb in Houston for under $500 a night that fits 8 people.\n\nMY THOUGHTS: it’s not AGI, but it’s a step toward more autonomous systems. The Operator UI is sleeker than Anthropic Claude Computer Use. I like that it punts it back to the user for logins and payments for security (without watching the user), but navigation and typing is slow. I had several times where the website detected it was an AI and blocked it (definitely monitor your first few searches). OpenAI may be using Operator to inform their AI agent strategy. It may be the first AI agent that’s really accessible to non-devs (no API integrations required!) Works well across use cases like travel, dining, and shopping. For research, I still recommend Google Gemini with Deep Research.\n\nWHY IT MATTERS: 2025 is the year of agentic AI. OpenAI, Anthropic, Google and Microsoft have all revealed their early AI agent bets, and this is just a 4o class model. The UX of watching an AI click around is not fun and often painful. But hopefully its accessibility can help people understand what working with hundreds of AI agents may look like.\n\nWHAT TO DO: if you have pro mode, give it a real test drive. After two years of gen AI, I've seen how hands-on testing gives you 10x better results and 100x clearer vision of where this is headed. Seriously. Test it: operator.chatgpt.com\n\n↓ ↓ ↓\n\nIf you want to immediately watch my introduction to AI agents webinar so you’re ready for 2025, watch it for free here: https://lnkd.in/dttywPU2",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7289170930663137280",
+  "images": [
+    "posts/r7289170930663137280-1.jpg"
+  ]
+}

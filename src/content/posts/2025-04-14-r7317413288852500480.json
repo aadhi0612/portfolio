@@ -1,0 +1,12 @@
+{
+  "id": "r7317413288852500480",
+  "date": "2025-04-14T05:07:59Z",
+  "title": "Turn any website into a llm.txt file with a single URL!",
+  "kind": "repost",
+  "author": "",
+  "text": "Turn any website into a 𝐥𝐥𝐦.𝐭𝐱𝐭 file with a single URL!\n\nJust add \"llmstxt.new\" in front of any URL and it instantly crawls, cleans, and formats the content into Markdown for use in RAG pipelines, AI agents, and LLM training or inference.\n\nllms.txt file is a web standard designed to help large language models like ChatGPT, Gemini, and Claude better understand and process website content.\n\nIt provides a structured overview of a site’s documentation, pages, and resources in a format built for LLMs.\n\nBy adding \"llmstxt. new/\" in front of any URL, it concatenates the entire website into the single-file standard.\n\nKey Features:\n\n• Generates llms.txt and llms-full.txt from any site\n• Extracts content, metadata, and structure in one pass\n• Easy to plug into LLM workflows\n• Chrome Extension and Firecrawl API support\n• Ideal for fine-tuning, embeddings, and agentic apps\n\nLink to the tool in the comments!\n\nIf you're interested in ML, LLMs, RAG, and AI Agents and want to receive Apps and tutorials every week, subscribe to AI Engineering (for free): https://lnkd.in/d9REmcqK",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7317413288852500480",
+  "images": [
+    "posts/r7317413288852500480-1.jpg"
+  ]
+}

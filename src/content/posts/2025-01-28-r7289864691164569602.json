@@ -1,0 +1,12 @@
+{
+  "id": "r7289864691164569602",
+  "date": "2025-01-28T04:39:41Z",
+  "title": "What is an AI Agent?",
+  "kind": "repost",
+  "author": "",
+  "text": "What is an AI Agent?\n\nAn AI agent is a software program that can interact with its environment, gather data, and use that data to achieve predetermined goals. AI agents can choose the best actions to perform to meet those goals.\n\nKey characteristics of AI agents are as follows:\n\nAn agent can perform autonomous actions without constant human intervention. Also, they can have a human in the loop to maintain control.\n- Agents have a memory to store individual preferences and allow for personalization. It can also store knowledge. An LLM can undertake information processing and decision-making functions.\n- Agents must be able to perceive and process the information available from their environment.\n- Agents can also use tools such as accessing the internet, using code interpreters and making API calls.\n- Agents can also collaborate with other agents or humans.\n\nMultiple types of AI agents are available such as learning agents, simple reflex agents, model-based reflex agents, goal-based agents, and utility-based agents.\n\nA system with AI agents can be built with different architectural approaches.\n\n1 - Single Agent: Agents can serve as personal assistants.\n2 - Multi-Agent: Agents can interact with each other in collaborative or competitive ways.\n3 - Human Machine: Agents can interact with humans to execute tasks more efficiently.\n\nOver to you: Have you used AI Agents?\n\n--\nSubscribe to our weekly newsletter to get a Free System Design PDF (158 pages): https://bit.ly/bbg-social\n\n#systemdesign #coding #interviewtips\n.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7289864691164569602",
+  "images": [
+    "posts/r7289864691164569602-1.jpg"
+  ]
+}

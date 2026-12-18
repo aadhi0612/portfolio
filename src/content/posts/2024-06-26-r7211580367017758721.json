@@ -1,0 +1,12 @@
+{
+  "id": "r7211580367017758721",
+  "date": "2024-06-26T04:05:44Z",
+  "title": "You should stop training your LLMs with RLHF! There are now methods that are much simpler and get much more st",
+  "kind": "repost",
+  "author": "",
+  "text": "You should stop training your LLMs with RLHF! There are now methods that are much simpler and get much more stable results!\n\nReinforcement Learning with Human Feedback (RLHF) requires training a reward model that learns to score pairs of prompt-response based on preference ranking provided by human labelers. Then, we use that reward model as part of an Actor-Critic reinforcement learning training process. Actor-Critic based methods are so unstable to train that converging to a useful model is practically black magic. Plus, you need to add a value head parallel to the language modeling head just to be able to compute the loss function.\n\nTrust Region Policy Optimization (TRPO) and Proximal Policy Optimization (PPO) were the latest refinements that allowed the actor-critic method to converge somewhat for LLM alignment training.\n\nRecently, we had methods that allowed us to bypass training a reward model and formulate the problem directly as a supervised learning problem! Direct Preference Optimization (DPO) builds from the fine-tuned model and incorporates the human alignment directly as part of the loss function, and Odds Ratio Preference Optimization (ORPO) combines the supervised learning fine-tuning and the human alignment into one training with a smart loss function!\n\nEverything with LLMs is becoming easier and easier!\n\n--\n👉 Don't forget to subscribe to my ML newsletter: https://lnkd.in/gCPC7_W7\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7211580367017758721",
+  "images": [
+    "posts/r7211580367017758721-1.jpg"
+  ]
+}

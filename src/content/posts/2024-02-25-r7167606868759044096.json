@@ -1,0 +1,12 @@
+{
+  "id": "r7167606868759044096",
+  "date": "2024-02-25T19:50:45Z",
+  "title": "Oauth 2.0 Explained With Simple Terms.",
+  "kind": "repost",
+  "author": "",
+  "text": "Oauth 2.0 Explained With Simple Terms.\n\nOAuth 2.0 is a powerful and secure framework that allows different applications to securely interact with each other on behalf of users without sharing sensitive credentials.\n\nThe entities involved in OAuth are the User, the Server, and the Identity Provider (IDP).\n\nWhat Can an OAuth Token Do?\n\nWhen you use OAuth, you get an OAuth token that represents your identity and permissions. This token can do a few important things:\n\nSingle Sign-On (SSO): With an OAuth token, you can log into multiple services or apps using just one login, making life easier and safer.\n\nAuthorization Across Systems: The OAuth token allows you to share your authorization or access rights across various systems, so you don't have to log in separately everywhere.\n\nAccessing User Profile: Apps with an OAuth token can access certain parts of your user profile that you allow, but they won't see everything.\n\nRemember, OAuth 2.0 is all about keeping you and your data safe while making your online experiences seamless and hassle-free across different applications and services.\n\nOver to you: Imagine you have a magical power to grant one wish to OAuth 2.0. What would that be? Maybe your suggestions actually lead to OAuth 3.\n\n–\nSubscribe to our weekly newsletter to get a Free System Design PDF (158 pages): https://bit.ly/3KCnWXq",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7167606868759044096",
+  "images": [
+    "posts/r7167606868759044096-1.jpg"
+  ]
+}

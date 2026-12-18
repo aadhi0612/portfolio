@@ -180,7 +180,8 @@ export type Post = {
   id: string;
   date: string;
   title: string;
-  kind: "event" | "post";
+  kind: "event" | "post" | "repost";
+  author?: string;
   text: string;
   url: string;
   sharedUrl?: string;

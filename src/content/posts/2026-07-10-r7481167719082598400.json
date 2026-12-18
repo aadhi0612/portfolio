@@ -1,0 +1,12 @@
+{
+  "id": "r7481167719082598400",
+  "date": "2026-07-10T02:09:37Z",
+  "title": "Bridging Physical Hardware and Automated Reasoning ️",
+  "kind": "repost",
+  "author": "AWS User Group Bengaluru 6,993 followers",
+  "text": "Bridging Physical Hardware and Automated Reasoning 🤖🎙️\n\nBuilding an autonomous system requires more than just writing software loops—it demands a seamless execution layer that bridges custom physical hardware with real-time, intelligent decision-making.\n\nWe are pleased to welcome Aadhityaa SB (AI Software Developer at EY India) to the stage at #ACDBLR26!\n\nIn his session, \"Voice-Controlled Intelligence Powered by AWS Strands Labs,\" Aadhityaa will break down the end-to-end design, manual assembly, and software logic behind a fully functional automated reasoning robot.\n\nWhat the audience will walk away with:\nCustom Hardware Integration: A deep look at the engineering process behind configuring, hand-assembling, and mapping software control flows directly to 3D-printed physical modules.\n\nAWS Strands Labs & Strands SDK: Learn how to leverage the Strands SDK to move past basic hardcoded commands into dynamic, automated reasoning pipelines that adapt based on real-world inputs.\n\nVoice-Controlled Execution Layers: Practical insight into building low-latency natural human interfaces that process spoken commands and translate them into actionable, multi-step robotic tasks.\n\nIf you are a systems engineer, product builder, or IoT architect interested in the intersection of physical robotics and cutting-edge edge intelligence, make sure this technical breakdown is on your calendar.\n\n👉 Review the agenda and secure your pass: https://lnkd.in/evgEaR4a\n\n#ACDBLR26",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7481167719082598400",
+  "images": [
+    "posts/r7481167719082598400-1.jpg"
+  ]
+}

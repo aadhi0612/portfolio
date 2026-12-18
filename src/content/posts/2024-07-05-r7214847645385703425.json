@@ -1,0 +1,12 @@
+{
+  "id": "r7214847645385703425",
+  "date": "2024-07-05T04:28:44Z",
+  "title": "When we think about Transformers, we tend to think about LLMs, but it revolutionized the world of Computer Vis",
+  "kind": "repost",
+  "author": "",
+  "text": "When we think about Transformers, we tend to think about LLMs, but it revolutionized the world of Computer Vision as well! The Vision Transformer has slowly been replacing typical convolutional networks when it comes to image analysis tasks.\n\nNothing in the Transformer architecture is intrinsically bound to NLP applications! As long as you can format your data into a sequence of vectors, you can feed it to a Transformer. It might feel odd to think about an image as a sequence of vectors, though.\n\nThe idea is to build visual tokens by breaking down the image into patches of pixels and flattening them down into vectors through a linear transformation. With a convolutional layer, we can transform an image into a sequence of vectors in one shot. As soon as we have vectors, we can pass them into a Transformer, as you would any textual tokens.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7214847645385703425",
+  "images": [
+    "posts/r7214847645385703425-1.jpg"
+  ]
+}

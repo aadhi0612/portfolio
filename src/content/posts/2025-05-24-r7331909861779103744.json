@@ -1,0 +1,12 @@
+{
+  "id": "r7331909861779103744",
+  "date": "2025-05-24T05:12:11Z",
+  "title": "I’ve been building MLOps systems for 6+ years.",
+  "kind": "repost",
+  "author": "",
+  "text": "I’ve been building MLOps systems for 6+ years.\nHere is the MLOps roadmap\n(with resources and courses included)\n\n📌 𝗡𝗼𝘁𝗲:\nRed asterisks = Must-have skills\nOthers = familiarity is enough (especially early on)\n\n▶️ 𝗠𝗟 & 𝗠𝗟𝗢𝗽𝘀 𝗙𝗼𝘂𝗻𝗱𝗮𝘁𝗶𝗼𝗻*\n→ Machine Learning Specialization – DeepLearning.AI - 🔗\nhttps://lnkd.in/dgVRyNds\n→ Designing Machine Learning Systems (Book) - 🔗 https://lnkd.in/da35r__z\n→ Model deployment in production - 🔗 https://lnkd.in/d8ueZQ2A\n\n▶️ 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 (𝗣𝘆𝘁𝗵𝗼𝗻)*\n→ Python general - 🔗 https://lnkd.in/dEZHAAKZ\n→ FastAPI / Flask - 🔗 https://lnkd.in/dpADd3gh\n→ Git (Version Control) - 🔗 https://lnkd.in/dytQZZm2\n→ Unit Testing - 🔗 https://lnkd.in/d-sYNxxz\n→ Integration Testing - 🔗 https://lnkd.in/d6waJuGp\n→ Docker (Must) - 🔗 https://lnkd.in/dnKai3jV\n→ CI/CD (only one)\n🔗 GitHub Actions → https://lnkd.in/dWTbrCZK\n🔗 CircleCI → https://lnkd.in/dtJBXEAP\n🔗 Jenkins → https://lnkd.in/didiekvW\n→ Load Testing (Locust) - 🔗 https://lnkd.in/dJiWpD-z\n→ A/B Testing - 🔗 https://lnkd.in/dbPHAuWH\n\n▶️ 𝗖𝗹𝗼𝘂𝗱 𝗜𝗻𝗳𝗿𝗮 (𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁)*\nPick one cloud provider. Learn via certification paths.\n→ AWS SageMaker (overview) - 🔗 https://lnkd.in/dhpHEfNj\n→ AWS Learning Path:\n1️⃣ AWS Cloud Practitioner (free) → https://lnkd.in/dVZUbXFZ\n2️⃣ AWS ML Associate → https://lnkd.in/dcHn3eH4\n3️⃣ AWS ML Specialty → https://lnkd.in/drRg8Hkt\n(Also: GCP Vertex AI, Azure ML)\n\n▶️ 𝗘𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁 𝗧𝗿𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗠𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝗻𝗴\n→ MLflow* - 🔗 https://lnkd.in/dPrF_8h2\n→ Grafana + Prometheus - 🔗 https://lnkd.in/dkvQY2Uv\n→ DataDog - 🔗 https://lnkd.in/dKvkcN48\n\n▶️ 𝗣𝗶𝗽𝗲𝗹𝗶𝗻𝗲 𝗢𝗿𝗰𝗵𝗲𝘀𝘁𝗿𝗮𝘁𝗶𝗼𝗻 & 𝗦𝗲𝗿𝘃𝗶𝗻𝗴\n→ Apache Airflow (good to know) - 🔗 https://lnkd.in/d-SmTBYA\n→ Kubeflow (best with GCP)\n→ MetaFlow\n→ EC2 / ECS / Kubernetes / Step Functions\n(Skip Kubernetes early on if possible)\n\n🚨𝗥𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝘂𝗿𝘀𝗲𝘀\n→ MLOps Zoomcamp (DataTalksClub)\n🔗 https://lnkd.in/dNUAY_iw\n→ MadeWithML by Goku\n🔗 https://lnkd.in/dRMprs-C\n→ Train & Deploy ML (GitHub)\n🔗 https://lnkd.in/dcyKaTp5\n→ Taking Python to Production by 🎧 Eric (Udemy)\n🔗 https://lnkd.in/dJ7a7tTH\n\n--\n♻️ Repost to help others 🤗\n➕ Follow me - Shantanu for Production AI - ML - MLOps content and Career tips!",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7331909861779103744",
+  "images": [
+    "posts/r7331909861779103744-1.jpg"
+  ]
+}

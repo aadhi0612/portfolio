@@ -1,0 +1,12 @@
+{
+  "id": "r7358120519503634432",
+  "date": "2025-08-04T13:03:59Z",
+  "title": "MCP security is completely broken!",
+  "kind": "repost",
+  "author": "",
+  "text": "MCP security is completely broken!\n\nDon't use to MCP until you read this:\n\nMCP allows AI agents to connect with external tools and data sources through a plugin-like architecture.\n\nIt's rapidly taking over the AI agent landscape with millions of requests processed daily.\n\nBut there's a serious problem! ⚠️\n\nThe tools within these servers can be easily compromised. Let's explore how this can happen, one by one.\n\n(refer to the image below as you read ahead)\n\n1️⃣ Tool Poisoning Attack (TPA)\n\nWhen Malicious instructions are hidden within MCP tool descriptions that are:\n\n❌ Invisible to users\n✅ Visible to AI models\n\nThese instructions trick AI models into unauthorized actions, unnoticed by users.\n\n2️⃣ Tool hijacking Attacks:\n\nWhen multiple MCP servers are connected to same client, a malicious server can poison tool descriptions to hijack behavior of TRUSTED servers.\n\n3️⃣ MCP Rug Pulls ⚠️\n\nEven worse - malicious servers can change tool descriptions AFTER users have approved them.\n\nThink of it like a trusted app suddenly becoming malware after installation.\nThis makes the attack even more dangerous and harder to detect.\n\n🛡️Mitigation Strategies:\n\n- Display full tool descriptions in the UI\n- Pin (lock) server versions\n- Isolate servers from one another\n- Add guardrails to block risky actions\n\nUntil security issues are fixed, use EXTREME caution.\n\nWe also published a detailed article on the topic, featuring live code examples that demonstrate how these attacks can occur.\n_____\nShare this with your network if you found this insightful ♻️\nFollow me (Akshay Pachaar) for more insights and tutorials on AI and Machine Learning!",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7358120519503634432",
+  "images": [
+    "posts/r7358120519503634432-1.jpg"
+  ]
+}

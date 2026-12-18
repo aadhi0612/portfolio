@@ -1,0 +1,12 @@
+{
+  "id": "r7221073392634933248",
+  "date": "2024-07-22T08:47:37Z",
+  "title": "With LangChain, it is not difficult to summarize text of any length. To summarize text with an LLM, there are",
+  "kind": "repost",
+  "author": "",
+  "text": "With LangChain, it is not difficult to summarize text of any length. To summarize text with an LLM, there are a few strategies.\n\nIf the whole text fits in the context window, then you can simply feed the raw data and get the result. LangChain refers to that strategy as the \"stuff \"chain type. Often, the number of tokens contained in the text is larger than the LLM's maximum capacity. A typical strategy is to break down the data into multiple chunks, summarize each chunk, and summarize the concatenated summaries in a final \"combine\" step. LangChain refers to this strategy as \"map-reduce \".\n\nAnother strategy is to begin the summary with the first chunk and refine it little by little with each of the following chunks. LangChain refers to this as \"refine \". For example, here is the prompt template used by LangChain for the refine step:\n\nYour job is to produce a final summary.\nWe have provided an existing summary up to a certain point: {existing_answer}\nWe have the opportunity to refine the existing summary (only if needed) with some more context below.\n------------\n{text}\n------------\nGiven the new context, refine the original summary\nIf the context isn't useful, return the original summary.\n\n--\n👉 LLM Bootcamp starts Aug 15th: https://lnkd.in/e3YdK6DT\n--",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7221073392634933248",
+  "images": [
+    "posts/r7221073392634933248-1.jpg"
+  ]
+}

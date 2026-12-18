@@ -5,5 +5,7 @@
   "kind": "event",
   "text": "Attended GEN AI 100 by Google Cloud in which I learned the following in this session.\nLLMs are powerful tools but we need to use them more effectively. Basic prompting techniques can be helpful, but for complex tasks, it is often necessary to go beyond basic prompting.\nAdvanced prompt engineering techniques can help you get the most out of LLMs by providing them with more informative and structured prompts, as well as using prior knowledge and logical reasoning to guide their responses.\n\nlearned more about MLOPS with Vertex AI and also other foundational Models, Like text to image, image-to-text, embedding apis, Codey etc...\nAlso most important thing is how we use conversational AI like Google Bard.\nThe prompt should be clear and specific so that the LLM knows exactly what is expected of it.\nThe prompt should be concise and to the point. Providing too much information can overwhelm the LLM and lead to inaccurate or irrelevant responses.\nThe prompt should be neutral and unbiased so that the LLM does not generate biased or discriminatory responses.\nThe prompt should be tested thoroughly to ensure that it is generating the desired output.\nThank you for the session Akanksha Bhusari,  Sunil Kumar Jang Bahadur, akanksha joshi, Bibin Varghese Naresh R. Jasotani Upasana Pati\n#gcp #cloudnloud #aiwithaadhi",
   "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7125913003891318785",
-  "images": []
+  "images": [
+    "posts/p7125913003891318785-1.png"
+  ]
 }

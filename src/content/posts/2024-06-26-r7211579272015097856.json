@@ -1,0 +1,12 @@
+{
+  "id": "r7211579272015097856",
+  "date": "2024-06-26T04:01:23Z",
+  "title": "The backpropagation algorithm is the heart of deep learning! That is the core reason why we can have those adv",
+  "kind": "repost",
+  "author": "",
+  "text": "The backpropagation algorithm is the heart of deep learning! That is the core reason why we can have those advanced models like LLMs.\n\nIn a previous video, we saw we can use the computational graph that is built as part of deep learning models to compute any derivatives of the network outputs with respect to the network inputs. Now we are going to see how we can use this computational graph to get the network to learn from the data by using the backpropagation algorithm. Let's get into it!",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7211579272015097856",
+  "images": [
+    "posts/r7211579272015097856-1.png"
+  ]
+}

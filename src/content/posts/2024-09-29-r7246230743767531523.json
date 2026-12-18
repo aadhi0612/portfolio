@@ -1,0 +1,12 @@
+{
+  "id": "r7246230743767531523",
+  "date": "2024-09-29T18:53:57Z",
+  "title": "Do you know how Netflix works so that your movie night isn't interrupted? Love this visualization!",
+  "kind": "repost",
+  "author": "",
+  "text": "Do you know how Netflix works so that your movie night isn't interrupted? Love this visualization!\n\nHere is a sneak peek into the Netlix technological stack:\n\n• 🖥️ Front-End: React, Node.js, Redux, RxJS\n• 🔧 Back-End: Spring Boot, Apache Kafka, Java, Python\n• 💾 Databases: AWS RDS (MySQL), Cassandra, DynamoDB, Redshift\n• 📊 Data Processing & Analytics: Apache Hadoop, Apache Spark, AWS Glue, Netflix Genie\n• 🎥 Video Storage & Delivery: Netflix Open Connect, Amazon S3, Amazon EC2, AWS Lambda\n• 🚀 DevOps & CI/CD: Jenkins, Spinnaker, Amazon CloudWatch, Grafana, Prometheus\n• 🤖 ML & Personalization: Amazon SageMaker, TensorFlow\n• 🔒 Security: AWS IAM, AWS KMS, AWS Shield\n\nImage credit: Chandresh Desai\n\nI'll share resources on building resilient architectures on AWS in the comments.\n\n——\nFollow Viktoria Semaan for the latest AWS & AI opportunities and insights",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7246230743767531523",
+  "images": [
+    "posts/r7246230743767531523-1.jpg"
+  ]
+}

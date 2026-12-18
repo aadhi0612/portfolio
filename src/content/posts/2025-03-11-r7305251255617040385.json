@@ -1,0 +1,12 @@
+{
+  "id": "r7305251255617040385",
+  "date": "2025-03-11T15:40:24Z",
+  "title": "OCR solved!",
+  "kind": "repost",
+  "author": "",
+  "text": "OCR solved!\n\nFor those of us that grew up in the ML/AI world, OCR was always this elusive goal—so close but so far! We could OCR things that are reasonably written and structured since the 50s—RCA released \"Readable\" OCR in 1955! It could read very neatly typewritten text.\n\nBUT! the reality is so messy... many documents are malformed, have weird figures mixed with text (tables are notoriously hard to get right), handwriting varies a ton, different languages have different quirks, etc.\n\nThe latest Google Gemini 2.0 model was already showing tremendous progress towards an ideal OCR solution. You can upload a PDF and you get surprisingly good results, that above all are ROBUST!\n\nToday, Mistral took a step further, releasing a model and API specifically for OCR. I believe it's the first OCR specific model to be released by a major lab.\n\nTo quote their announcement, \"unlike other models, Mistral OCR comprehends each element of documents—media, text, tables, equations—with unprecedented accuracy and cognition. It takes images and PDFs as input and extracts content in an ordered interleaved text and images.\n\nAll this progress has very practical impact; so many workflows are still done on paper, and if we're going to build agents to replace them we need to digitize those documents efficiently and reliably.\n\nBut also from an academic perspective, it feels we have finally achieved what was once considered a holy grail of artificial intelligence!\n\nLooking forward to seeing what's next.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7305251255617040385",
+  "images": [
+    "posts/r7305251255617040385-1.jpg"
+  ]
+}

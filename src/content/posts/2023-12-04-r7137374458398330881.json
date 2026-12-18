@@ -1,0 +1,12 @@
+{
+  "id": "r7137374458398330881",
+  "date": "2023-12-04T09:37:56Z",
+  "title": "There are several types of data distributions you might encounter in a dataset...",
+  "kind": "repost",
+  "author": "",
+  "text": "There are several types of data distributions you might encounter in a dataset...\n\nHere are some common ones:\n\n1️⃣ Normal Distribution (Bell Curve):\nCharacterized by a symmetric bell-shaped curve, where most of the data points cluster around the mean, with fewer and fewer appearing as you move away from the mean.\n\n2️⃣ Uniform Distribution:\nEach value within a certain range has an equal probability of occurring. The distribution is flat, with no peaks.\n\n3️⃣ Binomial Distribution:\nDescribes the number of successes in a fixed number of trials, with each trial having the same probability of success. It is characterized by a peak at the most probable number of successes.\n\n4️⃣ Poisson Distribution:\nUsed for count-based data, like the number of events happening in a fixed interval of time or space. It is characterized by a peak at lower values, with the frequency of values decreasing as they increase.\n\n5️⃣ Exponential Distribution:\nDescribes the time between events in a process where events occur continuously and independently at a constant average rate.\n\n6️⃣ Skewed Distribution (Left or Right):\nIn a skewed distribution, the tail of the distribution is longer on one side. In a right-skewed distribution, the tail is longer on the right, while in a left-skewed distribution, it is longer on the left.\n\n7️⃣ Bimodal/Multimodal Distribution:\nA distribution with two or more peaks. These peaks may vary in height and spread.\n\n8️⃣ Log-Normal Distribution:\nThis distribution is applicable when the logarithm of the variable is normally distributed. The distribution is skewed to the right.\n\nThese distributions are fundamental in statistics and data analysis, as they provide insights into the nature of the data and inform appropriate analytical strategies.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7137374458398330881",
+  "images": [
+    "posts/r7137374458398330881-1.jpg"
+  ]
+}

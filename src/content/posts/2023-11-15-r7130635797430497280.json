@@ -1,0 +1,12 @@
+{
+  "id": "r7130635797430497280",
+  "date": "2023-11-15T19:20:54Z",
+  "title": "Explaining 9 types of API testing. The method to download the high-resolution PDF is available at the end.",
+  "kind": "repost",
+  "author": "",
+  "text": "Explaining 9 types of API testing. The method to download the high-resolution PDF is available at the end.\n\n🔹 Smoke Testing\nThis is done after API development is complete. Simply validate if the APIs are working and nothing breaks.\n\n🔹 Functional Testing\nThis creates a test plan based on the functional requirements and compares the results with the expected results.\n\n🔹 Integration Testing\nThis test combines several API calls to perform end-to-end tests. The intra-service communications and data transmissions are tested.\n\n🔹 Regression Testing\nThis test ensures that bug fixes or new features shouldn’t break the existing behaviors of APIs.\n\n🔹 Load Testing\nThis tests applications’ performance by simulating different loads. Then we can calculate the capacity of the application.\n\n🔹 Stress Testing\nWe deliberately create high loads to the APIs and test if the APIs are able to function normally.\n\n🔹 Security Testing\nThis tests the APIs against all possible external threats.\n\n🔹 UI Testing\nThis tests the UI interactions with the APIs to make sure the data can be displayed properly.\n\n🔹 Fuzz Testing\nThis injects invalid or unexpected input data into the API and tries to crash the API. In this way, it identifies the API vulnerabilities.\n\nSubscribe to our newsletter to download the 𝐡𝐢𝐠𝐡-𝐫𝐞𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧 𝐜𝐡𝐞𝐚𝐭 𝐬𝐡𝐞𝐞𝐭. After signing up, find the download link on the success page: https://lnkd.in/egwCutXm\n\n#systemdesign #coding #interviewtips\n.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7130635797430497280",
+  "images": [
+    "posts/r7130635797430497280-1.jpg"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "r7425461429337726976",
+  "date": "2026-02-06T08:52:43Z",
+  "title": "The hard part of agentic AI isn’t the agent. It’s the operatin",
+  "kind": "repost",
+  "author": "Andreas Horn",
+  "text": "𝗧𝗵𝗲 𝗵𝗮𝗿𝗱 𝗽𝗮𝗿𝘁 𝗼𝗳 𝗮𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜 𝗶𝘀𝗻’𝘁 𝘁𝗵𝗲 𝗮𝗴𝗲𝗻𝘁. 𝗜𝘁’𝘀 𝘁𝗵𝗲 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗻𝗴 𝗺𝗼𝗱𝗲𝗹.\n\nOperating model = how agents run in the real world: ownership, controls, escalation paths, and measurable reliability at scale. If you can’t articulate this clearly, you’re not building agentic AI. You’re building GenAI with a to-do list.\n\nHere’s the 5-layer ladder that makes the gap obvious:\n\n𝗟𝗮𝘆𝗲𝗿 𝟭 - 𝗔𝗜 𝗮𝗻𝗱 𝗠𝗟\n→ Turn data into decisions (predict, classify, optimize)\n→ Output is a score, a label, or a recommendation\n\n𝗟𝗮𝘆𝗲𝗿 𝟮 - 𝗗𝗲𝗲𝗽 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴\n→ Neural networks that scale pattern recognition (vision, speech, complex signals)\n→ Performance rises with data, compute, and architecture\n\n𝗟𝗮𝘆𝗲𝗿 𝟯 - 𝗚𝗲𝗻𝗔𝗜\n→ Create new content (text, code, images) and reason in natural language\n→ Output is a draft, a summary, a plan, or a piece of code\n\n𝗟𝗮𝘆𝗲𝗿 𝟰 - 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀\n→ GenAI + tools that execute multi-step tasks toward a goal\n→ You see planning, tool orchestration, and task completion loops\n\n𝗟𝗮𝘆𝗲𝗿 𝟱 - 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜\n→ End-to-end process automation with monitoring, recovery, and handoffs\n→ You can run it safely at scale (tracing, rollback, cost control, compliance)\n\nReal agentic systems don’t sit next to your operating model. They either integrate into it, or they force you to build a new one. That’s where the real work starts. Building a real agentic system, means to build it like production software. Define the process, not the prompt. Add observability, safe failure modes, governance and approval points from day 1.\n\nGreat graphic by Luís Rodrigues.\n\n↓\n\n𝗜𝗳 𝗔𝗜 𝗶𝘀 𝗽𝗮𝗿𝘁 𝗼𝗳 𝘆𝗼𝘂𝗿 𝗷𝗼𝗯, 𝗺𝘆 𝗳𝗿𝗲𝗲 𝗻𝗲𝘄𝘀𝗹𝗲𝘁𝘁𝗲𝗿 𝗶𝘀 𝗳𝗼𝗿 𝘆𝗼𝘂. 𝗜 𝘀𝗵𝗮𝗿𝗲 𝗽𝗿𝗮𝗰𝘁𝗶𝗰𝗮𝗹 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄𝘀, 𝘁𝗼𝗼𝗹𝘀, 𝗮𝗻𝗱 𝘄𝗵𝗮𝘁’𝘀 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗰𝗵𝗮𝗻𝗴𝗶𝗻𝗴 𝗶𝗻 𝘁𝗵𝗲 𝗳𝗶𝗲𝗹𝗱: https://lnkd.in/dbf74Y9E",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7425461429337726976",
+  "images": [
+    "posts/r7425461429337726976-1.jpg"
+  ]
+}

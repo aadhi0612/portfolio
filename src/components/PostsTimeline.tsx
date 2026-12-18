@@ -6,6 +6,7 @@ const FILTERS = [
   { key: "all", label: "All" },
   { key: "event", label: "Events" },
   { key: "post", label: "Posts" },
+  { key: "repost", label: "Reposts" },
 ] as const;
 const PAGE = 15;
 
@@ -38,6 +39,7 @@ function PostCard({ p }: { p: Post }) {
           <time dateTime={p.date}>{fmt(p.date)}</time>
           <span className="rounded-full border border-stroke px-2 py-0.5 text-pink">{p.kind}</span>
           {p.images.length > 1 && <span>{p.images.length} photos</span>}
+          {p.author && <span className="normal-case tracking-normal">by {p.author}</span>}
         </div>
         <h3 className="mt-2 text-lg font-bold">{p.title}</h3>
         {p.text && <p className="mt-2 whitespace-pre-line text-sm text-muted">{body}</p>}

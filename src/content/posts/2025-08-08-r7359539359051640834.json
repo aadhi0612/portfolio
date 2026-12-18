@@ -1,0 +1,12 @@
+{
+  "id": "r7359539359051640834",
+  "date": "2025-08-08T11:01:56Z",
+  "title": "Our latest blog on open protocols for agent interoperability is a great read for this weekend: https://lnkd.in",
+  "kind": "repost",
+  "author": "",
+  "text": "Our latest blog on open protocols for agent interoperability is a great read for this weekend: https://lnkd.in/gWRB9Wru\n\nIn part three of this series, our team walks through building inter-agent systems with new Strands Agents SDK and MCP. Strands Agents is an open source SDK that takes a model-driven approach to building and running AI agents in just a few lines of Python code. Now, customers can easily deploy this system of multiple inter-connected agents on Amazon Web Services (AWS)—thanks to Nicholas Aldridge, James Ward, and Clare Liguori for breaking it down.\n\nSave this post and check out the blog for a practical example of an HR agent system that communicates with employee data agents.",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7359539359051640834",
+  "images": [
+    "posts/r7359539359051640834-1.jpg"
+  ]
+}
