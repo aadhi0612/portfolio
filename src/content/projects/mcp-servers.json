@@ -24,8 +24,8 @@
     "AgentCore"
   ],
   "images": [
-    "project-mcp-1.png",
-    "project-mcp-2.png"
+    "project-mcp-1.svg",
+    "project-mcp-2.svg"
   ],
   "from": "#34d399",
   "to": "#22d3ee"

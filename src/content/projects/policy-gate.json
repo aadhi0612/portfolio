@@ -23,7 +23,7 @@
     "DynamoDB"
   ],
   "images": [
-    "project-policy-gate-1.png"
+    "project-policy-gate-1.svg"
   ],
   "from": "#a78bfa",
   "to": "#ec4899"

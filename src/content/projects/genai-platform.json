@@ -23,7 +23,7 @@
     "Cloud Run"
   ],
   "images": [
-    "project-genai-platform-1.png"
+    "project-genai-platform-1.svg"
   ],
   "from": "#60a5fa",
   "to": "#22d3ee"
