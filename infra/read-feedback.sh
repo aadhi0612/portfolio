@@ -10,7 +10,13 @@ items = json.load(open(sys.argv[1]))["Items"]
 rows = [{k: list(v.values())[0] for k, v in i.items()} for i in items]
 rows.sort(key=lambda r: r["createdAt"], reverse=True)
 for r in rows:
-    print(f'{r["createdAt"][:16]}  {r.get("rating", "-")}/5  {r.get("name", "anonymous")}  <{r.get("email", "")}>')
+    who = f'{r.get("name", "anonymous")}  <{r.get("email", "")}>'
+    if r.get("type") == "speaker":
+        print(f'{r["createdAt"][:16]}  SPEAKER  {who}  [{r.get("format", "-")}]  {r.get("linkedin", "")}')
+        print("   Topic: " + r.get("topic", ""))
+    else:
+        print(f'{r["createdAt"][:16]}  {r.get("rating", "-")}/5  {who}  event: {r.get("event", "-")}')
     print("   " + r["message"].replace("\n", "\n   ") + "\n")
-print(len(rows), "feedback entries")
+n = sum(1 for r in rows if r.get("type") == "speaker")
+print(len(rows) - n, "feedback entries,", n, "speaker requests")
 PY

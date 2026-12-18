@@ -2,6 +2,7 @@ import { useState } from "react";
 import { profile } from "../lib/data";
 import { PageHeader, SpotlightCard, container } from "../components/ui";
 
+const linktree = "https://linktr.ee/aadhi0612";
 const field = "w-full rounded-2xl border border-stroke bg-bg/60 px-5 py-3.5 text-sm outline-none transition placeholder:text-muted focus:border-cyan";
 
 export default function Contact() {
@@ -18,7 +19,8 @@ export default function Contact() {
 
   const channels = [
     { k: "Email", v: profile.email, href: `mailto:${profile.email}` },
-    { k: "Phone", v: profile.phone, href: `tel:${profile.phone.replace(/\s/g, "")}` },
+    { k: "WhatsApp", v: profile.phone, href: `https://wa.me/${profile.phone.replace(/\D/g, "")}` },
+    { k: "Linktree", v: "linktr.ee/aadhi0612", href: linktree },
     ...profile.socials.filter((s) => s.label !== "Website").map((s) => ({ k: s.label, v: s.href.replace("https://", ""), href: s.href })),
   ];
 

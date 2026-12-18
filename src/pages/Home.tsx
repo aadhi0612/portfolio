@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { events, experience, profile, projects, roles, stats, type Project } from "../lib/data";
 import NetworkBackground from "../components/NetworkBackground";
 import Terminal from "../components/Terminal";
+import CommunityForms from "../components/CommunityForms";
 import ProjectCard from "../components/ProjectCard";
 import { ProjectModal } from "../components/modals";
 import { Counter, FitImage, ImageSlot, Reveal, SpotlightCard, TechChip, container } from "../components/ui";
@@ -150,6 +151,11 @@ export default function Home() {
         </div>
       </section>
 
+      {/* EVENT FEEDBACK + SPEAKER REQUESTS */}
+      <section className={`${container} py-16`} aria-label="Event feedback and speaker requests">
+        <CommunityForms id="home-forms" />
+      </section>
+
       {/* FEATURED PROJECTS */}
       <section className={`${container} py-16`}>
         <SectionTitle eyebrow="selected work" title="Featured" accent="projects" to="/projects" cta="All projects" />
@@ -201,22 +207,6 @@ export default function Home() {
             </Reveal>
           ))}
         </div>
-      </section>
-
-      {/* Feedback */}
-      <section className={`${container} py-16`} aria-labelledby="home-feedback">
-        <Reveal>
-          <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-stroke bg-white/[0.03] p-8 md:flex-row md:items-center md:p-12">
-            <div>
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-cyan">feedback</p>
-              <h2 id="home-feedback" className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">How did this site <span className="gradient-text">land?</span></h2>
-              <p className="mt-3 max-w-xl text-muted">Spotted something to improve, or found it useful? Leave a quick note. It goes privately to me.</p>
-            </div>
-            <Link to="/feedback" className="shrink-0 rounded-full bg-white px-8 py-4 font-semibold text-black transition hover:scale-105 hover:shadow-xl hover:shadow-cyan/30">
-              Share feedback →
-            </Link>
-          </div>
-        </Reveal>
       </section>
 
       {/* CTA */}

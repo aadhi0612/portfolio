@@ -42,7 +42,7 @@ describe("feedback handleRequest", () => {
     const r = await handleRequest(post(good), d);
     expect(r.statusCode).toBe(201);
     expect(d.save).toHaveBeenCalledWith({
-      id: "id-1", createdAt: "2026-12-18T10:00:00.000Z", message: good.message, rating: 5, name: "Sam", email: "sam@example.com",
+      id: "id-1", type: "feedback", createdAt: "2026-12-18T10:00:00.000Z", message: good.message, rating: 5, name: "Sam", email: "sam@example.com",
     });
   });
 
@@ -100,5 +100,41 @@ describe("feedback handleRequest", () => {
     const d = mk();
     await handleRequest(post({ message: "  hello\u0000 there friend  ", name: " A\u0007B " }), d);
     expect(d.save.mock.calls[0][0]).toMatchObject({ message: "hello there friend", name: "AB" });
+  });
+  it("saves_event_feedback_with_the_event_name_and_type", async () => {
+    const d = mk();
+    const r = await handleRequest(post({ ...good, event: "AWS UG Puducherry" }), d);
+    expect(r.statusCode).toBe(201);
+    expect(d.save).toHaveBeenCalledWith(expect.objectContaining({ type: "feedback", event: "AWS UG Puducherry" }));
+  });
+
+  const speaker = { type: "speaker", name: "Priya", email: "priya@example.com", topic: "Agentic AI on AWS", message: "A 30 minute demo of a multi-agent runtime with guardrails.", format: "virtual", linkedin: "https://linkedin.com/in/priya" };
+
+  it("saves_a_speaker_request", async () => {
+    const d = mk();
+    const r = await handleRequest(post(speaker), d);
+    expect(r.statusCode).toBe(201);
+    expect(d.save).toHaveBeenCalledWith(expect.objectContaining({ type: "speaker", name: "Priya", email: "priya@example.com", topic: "Agentic AI on AWS", format: "virtual" }));
+  });
+
+  it("speaker_request_needs_name_email_and_topic", async () => {
+    for (const bad of [{ ...speaker, name: "" }, { ...speaker, email: "" }, { ...speaker, topic: "" }, { ...speaker, email: "nope" }, { ...speaker, format: "hologram" }]) {
+      const d = mk();
+      const r = await handleRequest(post(bad), d);
+      expect(r.statusCode).toBe(400);
+      expect(d.save).not.toHaveBeenCalled();
+    }
+  });
+
+  it("speaker_honeypot_is_not_saved", async () => {
+    const d = mk();
+    const r = await handleRequest(post({ ...speaker, website: "http://spam" }), d);
+    expect(r.statusCode).toBe(201);
+    expect(d.save).not.toHaveBeenCalled();
+  });
+
+  it("rejects_unknown_type", async () => {
+    const d = mk();
+    expect((await handleRequest(post({ ...good, type: "admin" }), d)).statusCode).toBe(400);
   });
 });

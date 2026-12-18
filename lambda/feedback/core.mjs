@@ -9,28 +9,53 @@ const json = (statusCode, obj, headers = {}) => ({
 const clean = (v, max) => (typeof v === "string" ? v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max) : "");
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-/** Validates a feedback submission. Returns { ok: true, value } or { ok: false, error }. */
+const FORMATS = ["in-person", "virtual", "either"];
+const bad = (error) => ({ ok: false, error });
+
+/** Validates a submission: event feedback (default) or a speaker request. Returns { ok: true, value, honeypot } or { ok: false, error }. */
 export function parseFeedback(raw) {
   let b;
-  try { b = JSON.parse(raw ?? ""); } catch { return { ok: false, error: "Invalid request body." }; }
-  if (!b || typeof b !== "object") return { ok: false, error: "Invalid request body." };
+  try { b = JSON.parse(raw ?? ""); } catch { return bad("Invalid request body."); }
+  if (!b || typeof b !== "object") return bad("Invalid request body.");
+  const type = b.type ?? "feedback";
+  if (type !== "feedback" && type !== "speaker") return bad("Unknown form type.");
+  const honeypot = clean(b.website, 200) !== "";
+  const name = clean(b.name, 80);
+  const email = clean(b.email, 120);
+  if (email && !EMAIL.test(email)) return bad("That email address does not look right.");
+
+  if (type === "speaker") {
+    const topic = clean(b.topic, 120);
+    const message = clean(b.message, 5000);
+    if (!name) return bad("Please tell me your name.");
+    if (!email) return bad("Please add an email so I can reach you.");
+    if (topic.length < 3) return bad("Please add a talk topic.");
+    if (message.length < 10) return bad("Please describe your talk in a few lines (at least 10 characters).");
+    if (message.length > 2000) return bad("The description is too long (2000 characters max).");
+    const value = { type, name, email, topic, message };
+    if (b.format !== undefined && b.format !== "") {
+      if (!FORMATS.includes(b.format)) return bad("Format must be in-person, virtual or either.");
+      value.format = b.format;
+    }
+    const linkedin = clean(b.linkedin, 200);
+    if (linkedin) value.linkedin = linkedin;
+    return { ok: true, value, honeypot };
+  }
+
   const message = clean(b.message, 5000);
-  if (message.length < 5) return { ok: false, error: "Please write a little more (at least 5 characters)." };
-  if (message.length > 2000) return { ok: false, error: "Feedback is too long (2000 characters max)." };
-  const value = { message };
+  if (message.length < 5) return bad("Please write a little more (at least 5 characters).");
+  if (message.length > 2000) return bad("Feedback is too long (2000 characters max).");
+  const value = { type, message };
   if (b.rating !== undefined && b.rating !== null && b.rating !== "") {
     const rating = Number(b.rating);
-    if (!Number.isInteger(rating) || rating < 1 || rating > 5) return { ok: false, error: "Rating must be 1 to 5." };
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) return bad("Rating must be 1 to 5.");
     value.rating = rating;
   }
-  const name = clean(b.name, 80);
   if (name) value.name = name;
-  const email = clean(b.email, 120);
-  if (email) {
-    if (!EMAIL.test(email)) return { ok: false, error: "That email address does not look right." };
-    value.email = email;
-  }
-  return { ok: true, value, honeypot: clean(b.website, 200) !== "" };
+  if (email) value.email = email;
+  const event = clean(b.event, 120);
+  if (event) value.event = event;
+  return { ok: true, value, honeypot };
 }
 
 /** Pure handler. deps: { allowedOrigins, limiter, save, now, newId }. Feedback is write-only (no read route). */

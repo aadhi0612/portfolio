@@ -1,7 +1,8 @@
-export type FeedbackPayload = { message: string; rating?: number; name?: string; email?: string; website?: string };
+export type FeedbackPayload = { type?: "feedback"; message: string; rating?: number; name?: string; email?: string; event?: string; website?: string };
+export type SpeakerPayload = { type: "speaker"; name: string; email: string; topic: string; message: string; format?: "in-person" | "virtual" | "either"; linkedin?: string; website?: string };
 
 /** Sends visitor feedback to the private feedback endpoint. Throws an Error with a user-readable message on failure. */
-export async function submitFeedback(url: string | undefined, payload: FeedbackPayload, fetchFn: typeof fetch = fetch): Promise<void> {
+export async function submitFeedback(url: string | undefined, payload: FeedbackPayload | SpeakerPayload, fetchFn: typeof fetch = fetch): Promise<void> {
   if (!url) throw new Error("Feedback is not available right now.");
   let res: Response;
   try {
