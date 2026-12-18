@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { events, type Event } from "../lib/data";
+import { events, builderCenterUrl, type Event } from "../lib/data";
+import PostsTimeline from "../components/PostsTimeline";
 import { EventModal } from "../components/modals";
 import { FitImage, PageHeader, Reveal, SpotlightCard, Counter, container } from "../components/ui";
 
@@ -9,6 +10,12 @@ export default function Community() {
   return (
     <div className={container}>
       <PageHeader eyebrow="community" title="Stage &" accent="community" sub="Speaking, organizing and teaching: from meetup rooms to 5000-person conferences. Click an event for photos and details." />
+
+      <a href={builderCenterUrl} target="_blank" rel="noopener noreferrer"
+        className="mb-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stroke bg-white/[0.04] px-6 py-4 hover:bg-white/10">
+        <span><span className="font-mono text-[11px] uppercase tracking-widest text-muted">AWS Builder Center</span><br /><span className="font-bold">See my community badges and contributions</span></span>
+        <span className="text-cyan">builder.aws.com/community/@aadhityaa ↗</span>
+      </a>
 
       <div className="mb-12 grid grid-cols-2 gap-4 md:grid-cols-4">
         {[
@@ -44,6 +51,8 @@ export default function Community() {
           </Reveal>
         ))}
       </div>
+
+      <PostsTimeline />
 
       <EventModal event={open} onClose={() => setOpen(null)} />
     </div>

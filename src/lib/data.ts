@@ -1,5 +1,6 @@
 import projectsJson from "../content/projects.generated.json";
 import eventsJson from "../content/events.generated.json";
+import postsJson from "../content/posts.generated.json";
 
 export const profile = {
   name: "Aadhityaa SB",
@@ -16,6 +17,7 @@ export const profile = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/aadhi0612/" },
     { label: "GitHub", href: "https://github.com/aadhi0612" },
     { label: "Website", href: "https://flowcv.me/aadhi0612" },
+    { label: "AWS Builder Center", href: "https://builder.aws.com/community/@aadhityaa?tab=badges" },
   ],
 };
 
@@ -171,6 +173,22 @@ export type Event = {
 };
 
 export const events: Event[] = eventsJson as Event[];
+
+export const builderCenterUrl = "https://builder.aws.com/community/@aadhityaa?tab=badges";
+
+export type Post = {
+  id: string;
+  date: string;
+  title: string;
+  kind: "event" | "post";
+  text: string;
+  url: string;
+  sharedUrl?: string;
+  images: string[];
+};
+
+/** LinkedIn posts from the data export, newest first. */
+export const posts: Post[] = postsJson as Post[];
 
 export const education = [
   { title: "B.E. Mechanical Engineering", place: "Vel Tech High Tech Dr RR and Dr SR Engineering College", when: "2017 — 2021", note: "CGPA 7.6/10, First Class. Top 1% (90/7,000) in the Vel Tech entrance exam." },

@@ -41,6 +41,17 @@ describe("buildContent", () => {
   });
 
   it("returns empty arrays when dirs are empty or missing", () => {
-    expect(buildContent(root)).toEqual({ events: [], projects: [] });
+    expect(buildContent(root)).toEqual({ events: [], projects: [], posts: [] });
+  });
+
+  it("returns posts sorted newest first by date", () => {
+    put("posts", "a.json", { id: "a", date: "2023-01-05T10:00:00Z" });
+    put("posts", "b.json", { id: "b", date: "2026-09-12T17:41:34Z" });
+    put("posts", "c.json", { id: "c", date: "2024-04-29T08:43:00Z" });
+    expect(buildContent(root).posts.map((p) => p.id)).toEqual(["b", "c", "a"]);
+  });
+
+  it("returns empty posts when the posts dir is missing", () => {
+    expect(buildContent(root).posts).toEqual([]);
   });
 });

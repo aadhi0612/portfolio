@@ -1,0 +1,9 @@
+{
+  "id": "p7481605219336880128",
+  "date": "2026-07-11T07:08:06Z",
+  "title": "How does a database handle 500,000 transactions per second while staying accurate?",
+  "kind": "post",
+  "text": "How does a database handle 500,000 transactions per second while staying accurate?\nImagine millions of people buying things online at the exact same time. That puts huge pressure on computer systems. Most systems can handle a few thousand actions per second. OceanBase handles over 500,000 transactions every single second during peak time.\n\nA transaction is one action, like placing an order or making a payment. When hundreds of thousands of events happen at once, the database cannot make mistakes. It cannot mix up orders. It cannot charge someone twice. Every piece of information has to be correct.\n\nJoin the OceanBase Community: https://lnkd.in/gbB3pTnJ\n\nOceanBase is a distributed database. Instead of one computer doing all the work, many computers work together as a team. If one goes down, the others keep going. That is why banks and financial companies trust it. In those places, failure is simply not an option.\n\nKnow More: https://lnkd.in/gS4XAHjw\n\n#OceanBase #DistributedDatabase #MissionCritical #Scalability",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7481605219336880128",
+  "images": []
+}

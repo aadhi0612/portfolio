@@ -55,7 +55,7 @@
         "DynamoDB"
       ],
       "images": [
-        "project-policy-gate-1.png"
+        "project-policy-gate-1.svg"
       ],
       "from": "#a78bfa",
       "to": "#ec4899"
@@ -85,8 +85,8 @@
         "AgentCore"
       ],
       "images": [
-        "project-mcp-1.png",
-        "project-mcp-2.png"
+        "project-mcp-1.svg",
+        "project-mcp-2.svg"
       ],
       "from": "#34d399",
       "to": "#22d3ee"
@@ -115,7 +115,7 @@
         "Cognito"
       ],
       "images": [
-        "project-healthcare-1.png"
+        "project-healthcare-1.svg"
       ],
       "from": "#f472b6",
       "to": "#f59e0b"
@@ -144,7 +144,7 @@
         "Step Functions"
       ],
       "images": [
-        "project-graphrag-1.png"
+        "project-graphrag-1.svg"
       ],
       "from": "#38bdf8",
       "to": "#a78bfa"
@@ -173,7 +173,7 @@
         "Cloud Run"
       ],
       "images": [
-        "project-genai-platform-1.png"
+        "project-genai-platform-1.svg"
       ],
       "from": "#60a5fa",
       "to": "#22d3ee"
@@ -202,8 +202,8 @@
         "Azure"
       ],
       "images": [
-        "project-ai-catalog-1.png",
-        "project-ai-catalog-2.png"
+        "project-ai-catalog-1.svg",
+        "project-ai-catalog-2.svg"
       ],
       "from": "#fbbf24",
       "to": "#f97316"
@@ -231,8 +231,8 @@
         "Firestore"
       ],
       "images": [
-        "project-ad-studio-1.png",
-        "project-ad-studio-2.png"
+        "project-ad-studio-1.svg",
+        "project-ad-studio-2.svg"
       ],
       "from": "#f472b6",
       "to": "#8b5cf6"
@@ -293,7 +293,7 @@
         "Cognito"
       ],
       "images": [
-        "project-saas-1.png"
+        "project-saas-1.svg"
       ],
       "from": "#2dd4bf",
       "to": "#3b82f6"
