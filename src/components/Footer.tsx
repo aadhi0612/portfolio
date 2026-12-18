@@ -23,7 +23,7 @@ export default function Footer() {
         <div className="text-sm">
           <div className="mb-3 font-mono text-xs uppercase tracking-widest text-cyan">Explore</div>
           <div className="grid grid-cols-2 gap-2 text-muted">
-            {["projects", "experience", "skills", "community", "contact"].map((p) => (
+            {["projects", "experience", "skills", "community", "feedback", "contact"].map((p) => (
               <Link key={p} to={`/${p}`} className="capitalize transition hover:text-white">{p}</Link>
             ))}
           </div>

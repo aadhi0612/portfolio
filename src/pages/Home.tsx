@@ -54,7 +54,7 @@ export default function Home() {
       <section ref={root} className="relative flex min-h-screen items-center overflow-hidden pb-16 pt-32">
         <NetworkBackground />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-bg to-transparent" />
-        <div className={`${container} relative z-10 grid items-center gap-14 lg:grid-cols-[1.15fr_1fr]`}>
+        <div className={`${container} relative z-10 grid items-center gap-14 lg:grid-cols-[1fr_1.2fr]`}>
           <div>
             <p className="blur-in mb-6 inline-flex items-center gap-2 rounded-full border border-cyan/40 bg-cyan/10 px-4 py-1.5 font-mono text-xs uppercase tracking-[0.2em] text-cyan">
               <span className="h-2 w-2 animate-pulse rounded-full bg-lime" /> {profile.tagline}
@@ -91,7 +91,7 @@ export default function Home() {
           </div>
 
           <div className="blur-in flex justify-center lg:justify-end">
-            <div className="w-full max-w-xl">
+            <div className="w-full max-w-3xl">
               <Terminal />
               <div className="mt-4 flex flex-wrap gap-3">
                 <div className="rounded-2xl border border-stroke bg-surface/90 px-5 py-3 backdrop-blur">
@@ -201,6 +201,22 @@ export default function Home() {
             </Reveal>
           ))}
         </div>
+      </section>
+
+      {/* Feedback */}
+      <section className={`${container} py-16`} aria-labelledby="home-feedback">
+        <Reveal>
+          <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-stroke bg-white/[0.03] p-8 md:flex-row md:items-center md:p-12">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.3em] text-cyan">feedback</p>
+              <h2 id="home-feedback" className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">How did this site <span className="gradient-text">land?</span></h2>
+              <p className="mt-3 max-w-xl text-muted">Spotted something to improve, or found it useful? Leave a quick note. It goes privately to me.</p>
+            </div>
+            <Link to="/feedback" className="shrink-0 rounded-full bg-white px-8 py-4 font-semibold text-black transition hover:scale-105 hover:shadow-xl hover:shadow-cyan/30">
+              Share feedback →
+            </Link>
+          </div>
+        </Reveal>
       </section>
 
       {/* CTA */}

@@ -8,6 +8,7 @@ BRANCH=main
 cd "$(dirname "$0")/.."
 
 CHAT_URL=$(aws lambda get-function-url-config --function-name aadhityaa-portfolio-chat --query FunctionUrl --output text)
+FEEDBACK_URL=$(aws lambda get-function-url-config --function-name aadhityaa-portfolio-feedback --query FunctionUrl --output text 2>/dev/null || true)
 
 APP_ID=$(aws amplify list-apps --query "apps[?name=='$APP_NAME'].appId | [0]" --output text)
 if [ "$APP_ID" = "None" ] || [ -z "$APP_ID" ]; then
@@ -15,13 +16,14 @@ if [ "$APP_ID" = "None" ] || [ -z "$APP_ID" ]; then
   HEADERS=$'customHeaders:\n  - pattern: "**/*"\n    headers:\n      - key: Strict-Transport-Security\n        value: "max-age=31536000; includeSubDomains"\n      - key: X-Content-Type-Options\n        value: nosniff\n      - key: X-Frame-Options\n        value: DENY\n      - key: Referrer-Policy\n        value: strict-origin-when-cross-origin\n'
   APP_ID=$(aws amplify create-app --name "$APP_NAME" --platform WEB \
     --custom-rules "$RULES" --custom-headers "$HEADERS" \
-    --environment-variables "VITE_CHAT_URL=$CHAT_URL" --query app.appId --output text)
+    --environment-variables "VITE_CHAT_URL=$CHAT_URL,VITE_FEEDBACK_URL=$FEEDBACK_URL" --query app.appId --output text)
   aws amplify create-branch --app-id "$APP_ID" --branch-name "$BRANCH" --stage PRODUCTION >/dev/null
 fi
+aws amplify update-app --app-id "$APP_ID" --environment-variables "VITE_CHAT_URL=$CHAT_URL,VITE_FEEDBACK_URL=$FEEDBACK_URL" >/dev/null
 DOMAIN=$(aws amplify get-app --app-id "$APP_ID" --query app.defaultDomain --output text)
 echo "app $APP_ID  https://$BRANCH.$DOMAIN"
 
-VITE_CHAT_URL="$CHAT_URL" npm run build >/dev/null
+VITE_CHAT_URL="$CHAT_URL" VITE_FEEDBACK_URL="$FEEDBACK_URL" npm run build >/dev/null
 rm -f /tmp/portfolio-dist.zip
 (cd dist && zip -qr /tmp/portfolio-dist.zip .)
 

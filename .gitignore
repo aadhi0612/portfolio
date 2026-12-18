@@ -5,6 +5,7 @@ dist
 open-router-api-key
 *.zip
 lambda/chat/dist
+lambda/feedback/dist
 src/content/*.generated.json
 .superpowers
 .DS_Store

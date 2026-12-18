@@ -230,10 +230,10 @@ export default function Terminal() {
   }
 
   return (
-    <div className="w-full max-w-xl overflow-hidden rounded-2xl border border-stroke bg-[#070b1d]/90 shadow-2xl shadow-cyan/10 backdrop-blur">
+    <div className="w-full max-w-3xl overflow-hidden rounded-2xl border border-stroke bg-[#070b1d]/90 shadow-2xl shadow-cyan/10 backdrop-blur">
       <div className="flex items-center gap-2 border-b border-stroke px-4 py-3">
         <span className="h-3 w-3 rounded-full bg-pink" /><span className="h-3 w-3 rounded-full bg-amber-300" /><span className="h-3 w-3 rounded-full bg-lime" />
-        <span className="ml-3 font-mono text-xs text-muted">portfolio — interactive terminal</span>
+        <span className="ml-3 font-mono text-sm text-muted">portfolio — interactive terminal</span>
         <button
           type="button"
           role="switch"
@@ -258,7 +258,7 @@ export default function Terminal() {
           <span>{aiMode ? "On" : "Off"}</span>
         </button>
       </div>
-      <div ref={outputRef} className="h-[19rem] overflow-y-auto p-5 font-mono text-[12.5px] leading-relaxed" onClick={() => inputRef.current?.focus()}>
+      <div ref={outputRef} className="h-[26rem] overflow-y-auto p-6 font-mono text-[14px] leading-relaxed md:h-[32rem] md:text-[15px]" onClick={() => inputRef.current?.focus()}>
         <div aria-live="polite" className="space-y-2">
           {aiMode && (
             <div className="whitespace-pre-wrap text-slate-300">

@@ -10,6 +10,7 @@ import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Skills from "./pages/Skills";
 import Community from "./pages/Community";
+import Feedback from "./pages/Feedback";
 import Contact from "./pages/Contact";
 
 function Page({ children }: { children: ReactNode }) {
@@ -48,6 +49,7 @@ export default function App() {
               <Route path="/experience" element={<Page><Experience /></Page>} />
               <Route path="/skills" element={<Page><Skills /></Page>} />
               <Route path="/community" element={<Page><Community /></Page>} />
+              <Route path="/feedback" element={<Page><Feedback /></Page>} />
               <Route path="/contact" element={<Page><Contact /></Page>} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
