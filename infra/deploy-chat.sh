@@ -8,7 +8,7 @@ FN=aadhityaa-portfolio-chat
 ROLE=aadhityaa-portfolio-chat-role
 SECRET=aadhityaa-portfolio/openrouter
 KEYFILE="$HOME/.config/aadhityaa-portfolio/openrouter.key"
-ORIGINS="${1:-http://localhost:5173}"
+ORIGINS="${1:-https://withaadhi.com,https://www.withaadhi.com,https://main.dfwvty7ammpjq.amplifyapp.com,http://localhost:5173}"
 ZIP=lambda/chat/dist/chat.zip
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 export AWS_DEFAULT_REGION=$REGION AWS_PAGER=""
