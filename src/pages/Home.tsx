@@ -84,7 +84,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="blur-in mt-10 flex flex-wrap gap-x-8 gap-y-3 font-mono text-xs text-muted">
-              {["AWS Community Builder", "50+ talks", "Speaker · TechX 2024", "AWS Community Day 2026"].map((t) => (
+              {["AWS Community Builder", "252+ events", "Speaker · TechX 2024", "AWS Community Day 2026"].map((t) => (
                 <span key={t} className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-pink" />{t}</span>
               ))}
             </div>

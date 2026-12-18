@@ -9,7 +9,7 @@ export default function Community() {
 
   return (
     <div className={container}>
-      <PageHeader eyebrow="community" title="Stage &" accent="community" sub="Speaking, organizing and teaching: from meetup rooms to 5000-person conferences. Click an event for photos and details." />
+      <PageHeader eyebrow="community" title="Stage &" accent="community" sub="Speaking, organizing and teaching since 2023: 252+ events, mostly in person, from meetup rooms to 5000-person conferences. Click an event for photos and details." />
 
       <a href={builderCenterUrl} target="_blank" rel="noopener noreferrer"
         className="mb-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-stroke bg-white/[0.04] px-6 py-4 hover:bg-white/10">
@@ -19,9 +19,9 @@ export default function Community() {
 
       <div className="mb-12 grid grid-cols-2 gap-4 md:grid-cols-4">
         {[
-          { v: 50, s: "+", l: "sessions delivered" },
-          { v: 30, s: "", l: "virtual" },
-          { v: 20, s: "", l: "in person" },
+          { v: 252, s: "+", l: "events since 2023" },
+          { v: 152, s: "+", l: "in person" },
+          { v: 100, s: "", l: "virtual" },
           { v: 5000, s: "+", l: "largest audience" },
         ].map((x) => (
           <SpotlightCard key={x.l} className="p-5 text-center" tilt={false}>

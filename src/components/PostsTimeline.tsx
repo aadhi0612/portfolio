@@ -15,6 +15,7 @@ const fmt = (iso: string) =>
 function PostCard({ p }: { p: Post }) {
   const [open, setOpen] = useState(false);
   const [img, setImg] = useState(0);
+  const [embed, setEmbed] = useState(false);
   const long = p.text.length > 280;
   const body = open || !long ? p.text : p.text.slice(0, 280).trimEnd() + "…";
   return (
@@ -42,9 +43,19 @@ function PostCard({ p }: { p: Post }) {
         {p.text && <p className="mt-2 whitespace-pre-line text-sm text-muted">{body}</p>}
         <div className="mt-3 flex gap-4 text-sm">
           {long && <button onClick={() => setOpen(!open)} className="text-cyan hover:underline">{open ? "Show less" : "Read more"}</button>}
+          <button onClick={() => setEmbed(!embed)} className="text-cyan hover:underline">{embed ? "Hide original post" : "Show original post"}</button>
           <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-cyan hover:underline">View on LinkedIn ↗</a>
           {p.sharedUrl && <a href={p.sharedUrl} target="_blank" rel="noopener noreferrer" className="text-cyan hover:underline">Shared link ↗</a>}
         </div>
+        {embed && (
+          <iframe
+            title={`LinkedIn post: ${p.title}`}
+            src={p.url.replace("/feed/update/", "/embed/feed/update/")}
+            loading="lazy"
+            className="mt-4 h-[560px] w-full rounded-xl border border-stroke bg-white"
+            allowFullScreen
+          />
+        )}
       </div>
     </article>
   );

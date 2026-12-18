@@ -12,7 +12,7 @@ export const profile = {
   resume: "/Aadhityaa_SB_Resume.pdf",
   photo: "profile.jpg",
   about:
-    "AI Developer with 6+ years building and deploying production AI systems: LLMs, agentic AI, multi-agent orchestration, Model Context Protocol, RAG/GraphRAG, MLOps and AIOps across AWS, GCP and Azure. A forward-deployed engineer who embeds with client teams, turns requirements into production AI, and documents and hands over what ships. Manages and mentors teams of 10+, and has delivered 50+ technical sessions as an AWS Community Builder.",
+    "AI Developer with 6+ years building and deploying production AI systems: LLMs, agentic AI, multi-agent orchestration, Model Context Protocol, RAG/GraphRAG, MLOps and AIOps across AWS, GCP and Azure. A forward-deployed engineer who embeds with client teams, turns requirements into production AI, and documents and hands over what ships. Manages and mentors teams of 10+, and has delivered 252+ events and sessions since 2023 (about 100 virtual, the rest in person) as an AWS Community Builder.",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/aadhi0612/" },
     { label: "GitHub", href: "https://github.com/aadhi0612" },
@@ -25,7 +25,7 @@ export const roles = ["Agent Builder", "MCP Engineer", "Forward Deployed Enginee
 
 export const stats = [
   { value: 6, suffix: "+", label: "Years building AI" },
-  { value: 50, suffix: "+", label: "Talks & sessions" },
+  { value: 252, suffix: "+", label: "Events & sessions since 2023" },
   { value: 10, suffix: "+", label: "Engineers led" },
   { value: 2.5, suffix: "M", label: "Students reached at Camu", decimals: 1 },
   { value: 8067, suffix: "", label: "Incident tickets classified" },
