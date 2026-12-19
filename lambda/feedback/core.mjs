@@ -55,6 +55,8 @@ export function parseFeedback(raw) {
   if (email) value.email = email;
   const event = clean(b.event, 120);
   if (event) value.event = event;
+  const eventDetails = clean(b.eventDetails, 200);
+  if (eventDetails) value.eventDetails = eventDetails;
   return { ok: true, value, honeypot };
 }
 

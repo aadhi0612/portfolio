@@ -137,4 +137,11 @@ describe("feedback handleRequest", () => {
     const d = mk();
     expect((await handleRequest(post({ ...good, type: "admin" }), d)).statusCode).toBe(400);
   });
+
+  it("saves_event_details_with_feedback", async () => {
+    const d = mk();
+    const r = await handleRequest(post({ ...good, event: "Community Day", eventDetails: "27 Jul 2026, Chennai, in person" }), d);
+    expect(r.statusCode).toBe(201);
+    expect(d.save).toHaveBeenCalledWith(expect.objectContaining({ event: "Community Day", eventDetails: "27 Jul 2026, Chennai, in person" }));
+  });
 });

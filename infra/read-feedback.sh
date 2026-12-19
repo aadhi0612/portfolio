@@ -15,7 +15,7 @@ for r in rows:
         print(f'{r["createdAt"][:16]}  SPEAKER  {who}  [{r.get("format", "-")}]  {r.get("linkedin", "")}')
         print("   Topic: " + r.get("topic", ""))
     else:
-        print(f'{r["createdAt"][:16]}  {r.get("rating", "-")}/5  {who}  event: {r.get("event", "-")}')
+        print(f'{r["createdAt"][:16]}  {r.get("rating", "-")}/5  {who}  event: {r.get("event", "-")} ({r.get("eventDetails", "")})')
     print("   " + r["message"].replace("\n", "\n   ") + "\n")
 n = sum(1 for r in rows if r.get("type") == "speaker")
 print(len(rows) - n, "feedback entries,", n, "speaker requests")

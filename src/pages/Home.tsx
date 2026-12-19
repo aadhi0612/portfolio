@@ -80,7 +80,7 @@ export default function Home() {
               <a href={profile.resume} target="_blank" rel="noreferrer" className="rounded-full border-2 border-white/30 px-8 py-4 text-sm font-semibold transition hover:scale-105 hover:border-white hover:bg-white/10">
                 Download resume ↓
               </a>
-              <Link to="/contact" className="rounded-full px-6 py-4 text-sm font-semibold text-muted transition hover:text-white">
+              <Link to="/contact" className="say-hi rounded-full border-2 border-cyan bg-cyan/10 px-8 py-4 text-sm font-semibold text-cyan shadow-lg shadow-cyan/30 transition hover:scale-105 hover:bg-cyan hover:text-black">
                 Say hi ↗
               </Link>
             </div>

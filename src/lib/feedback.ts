@@ -1,4 +1,4 @@
-export type FeedbackPayload = { type?: "feedback"; message: string; rating?: number; name?: string; email?: string; event?: string; website?: string };
+export type FeedbackPayload = { type?: "feedback"; message: string; rating?: number; name?: string; email?: string; event?: string; eventDetails?: string; website?: string };
 export type SpeakerPayload = { type: "speaker"; name: string; email: string; topic: string; message: string; format?: "in-person" | "virtual" | "either"; linkedin?: string; website?: string };
 
 /** Sends visitor feedback to the private feedback endpoint. Throws an Error with a user-readable message on failure. */

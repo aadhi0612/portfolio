@@ -10,6 +10,7 @@ export default function FeedbackForm() {
   const [rating, setRating] = useState(0);
   const [hover, setHover] = useState(0);
   const [event, setEvent] = useState("");
+  const [eventDetails, setEventDetails] = useState("");
   const [message, setMessage] = useState("");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -25,7 +26,8 @@ export default function FeedbackForm() {
       await submitFeedback(import.meta.env.VITE_FEEDBACK_URL, {
         type: "feedback", message, website,
         ...(rating ? { rating } : {}),
-        ...(event ? { event } : {}),
+        ...(event.trim() ? { event } : {}),
+        ...(eventDetails.trim() ? { eventDetails } : {}),
         ...(name.trim() ? { name } : {}),
         ...(email.trim() ? { email } : {}),
       });
@@ -47,11 +49,13 @@ export default function FeedbackForm() {
 
   return (
     <form onSubmit={send} className="space-y-4">
-      <select value={event} onChange={(e) => setEvent(e.target.value)} aria-label="Which event?" className={field}>
-        <option value="">Which event? (optional)</option>
-        {events.map((ev) => <option key={ev.id} value={ev.title}>{ev.title}</option>)}
-        <option value="Other event">Other event</option>
-      </select>
+      <input required list="event-names" value={event} maxLength={120} onChange={(e) => setEvent(e.target.value)}
+        placeholder="Event name (pick or type)" aria-label="Event name" className={field} />
+      <datalist id="event-names">
+        {events.map((ev) => <option key={ev.id} value={ev.title} />)}
+      </datalist>
+      <input value={eventDetails} maxLength={200} onChange={(e) => setEventDetails(e.target.value)}
+        placeholder="Event details: date, city or online (optional)" aria-label="Event details" className={field} />
       <fieldset>
         <legend className="mb-2 text-sm text-muted">How was it? (optional)</legend>
         <div className="flex gap-1" onMouseLeave={() => setHover(0)}>
