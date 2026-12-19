@@ -18,11 +18,20 @@ export function parseFeedback(raw) {
   try { b = JSON.parse(raw ?? ""); } catch { return bad("Invalid request body."); }
   if (!b || typeof b !== "object") return bad("Invalid request body.");
   const type = b.type ?? "feedback";
-  if (type !== "feedback" && type !== "speaker") return bad("Unknown form type.");
+  if (type !== "feedback" && type !== "speaker" && type !== "hello") return bad("Unknown form type.");
   const honeypot = clean(b.website, 200) !== "";
   const name = clean(b.name, 80);
   const email = clean(b.email, 120);
   if (email && !EMAIL.test(email)) return bad("That email address does not look right.");
+
+  if (type === "hello") {
+    const message = clean(b.message, 5000);
+    if (!name) return bad("Please tell me your name.");
+    if (!email) return bad("Please add an email so I can reply.");
+    if (message.length < 5) return bad("Please write a little more (at least 5 characters).");
+    if (message.length > 2000) return bad("The message is too long (2000 characters max).");
+    return { ok: true, value: { type, name, email, message }, honeypot };
+  }
 
   if (type === "speaker") {
     const topic = clean(b.topic, 120);

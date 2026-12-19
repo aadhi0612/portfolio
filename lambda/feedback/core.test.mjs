@@ -144,4 +144,14 @@ describe("feedback handleRequest", () => {
     expect(r.statusCode).toBe(201);
     expect(d.save).toHaveBeenCalledWith(expect.objectContaining({ event: "Community Day", eventDetails: "27 Jul 2026, Chennai, in person" }));
   });
+
+  it("saves_a_hello_message_needing_name_and_email", async () => {
+    const d = mk();
+    const hello = { type: "hello", name: "Sam", email: "sam@example.com", message: "Loved your talk, can we chat?" };
+    expect((await handleRequest(post(hello), d)).statusCode).toBe(201);
+    expect(d.save).toHaveBeenCalledWith(expect.objectContaining({ type: "hello", name: "Sam", email: "sam@example.com" }));
+    const d2 = mk();
+    expect((await handleRequest(post({ ...hello, email: "" }), d2)).statusCode).toBe(400);
+    expect(d2.save).not.toHaveBeenCalled();
+  });
 });

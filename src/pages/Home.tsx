@@ -77,11 +77,11 @@ export default function Home() {
               <Link to="/projects" className="rounded-full accent-gradient px-8 py-4 text-sm font-semibold text-black transition hover:scale-105 hover:shadow-lg hover:shadow-cyan/30">
                 Explore projects →
               </Link>
-              <a href={profile.resume} target="_blank" rel="noreferrer" className="rounded-full border-2 border-white/30 px-8 py-4 text-sm font-semibold transition hover:scale-105 hover:border-white hover:bg-white/10">
+              <a href={profile.resume} download="Aadhityaa_SB_Resume.pdf" className="rounded-full border-2 border-white bg-white/10 px-8 py-4 text-sm font-bold text-white transition hover:scale-105 hover:bg-white hover:text-black">
                 Download resume ↓
               </a>
-              <Link to="/contact" className="say-hi rounded-full border-2 border-cyan bg-cyan/10 px-8 py-4 text-sm font-semibold text-cyan shadow-lg shadow-cyan/30 transition hover:scale-105 hover:bg-cyan hover:text-black">
-                Say hi ↗
+              <Link to="/contact" className="say-hi rounded-full bg-gradient-to-r from-pink via-purple-500 to-cyan px-8 py-4 text-sm font-bold text-black shadow-lg shadow-pink/30 transition hover:scale-105 hover:brightness-110">
+                👋 Say hi ↗
               </Link>
             </div>
             <div className="blur-in mt-10 flex flex-wrap gap-x-8 gap-y-3 font-mono text-xs text-muted">
