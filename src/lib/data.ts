@@ -170,6 +170,7 @@ export type Event = {
   summary: string;
   details: string[];
   images: string[];
+  deck?: { label: string; href: string };
 };
 
 export const events: Event[] = eventsJson as Event[];

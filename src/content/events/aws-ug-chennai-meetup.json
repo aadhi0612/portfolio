@@ -1,0 +1,30 @@
+{
+  "order": -1,
+  "id": "aws-ug-chennai-meetup",
+  "title": "AWS User Group Chennai Meetup",
+  "kind": "Speaker",
+  "when": "19 Dec 2026",
+  "summary": "Spoke on \"From Prompt to Production: Watching an AI Agent Think, Act and Get Stopped, Live on AgentCore\" at the AWS User Group Chennai meetup, alongside fellow AWS Community Builders Jaya Ganesh K and Muthukumar Oman.",
+  "details": [
+    "Venue: Intellect Design Arena, 11th Floor Anand, Seethakathi Business Centre, Anna Salai, Thousand Lights, Chennai. In person, 9:30 AM.",
+    "A 40-minute guided walkthrough (level 300-400) of Amazon Bedrock AgentCore: one agent runs a simulated co-working room through Cognito sign-in, Runtime, Gateway, Cedar policy, Memory and Lambda tools.",
+    "Live scenes: an easy win, preferences remembered across sessions, a Gateway refusal the agent learns from, a prompt-injection trap that the Gateway still stops, and a rapid-call flood stopped inside the tool.",
+    "Key idea: the model proposes, the control path decides. Put controls outside the model, make the Gateway the choke point, and show every step as a typed event.",
+    "Checked on the deployed stack: 3 of 3 injection checks stopped, 161 automated tests passing, about 7.9 s cold start, roughly $0.003 estimated per run.",
+    "Slides are available to download from this page."
+  ],
+  "images": [
+    "event-aws-ug-chennai-poster.jpg",
+    "event-aws-ug-chennai-1.jpg",
+    "event-aws-ug-chennai-2.jpg",
+    "event-aws-ug-chennai-3.jpg",
+    "event-aws-ug-chennai-4.jpg",
+    "event-aws-ug-chennai-5.jpg",
+    "event-aws-ug-chennai-6.jpg",
+    "event-aws-ug-chennai-7.jpg"
+  ],
+  "deck": {
+    "label": "Download the slides (PDF)",
+    "href": "/talks/agentcore-from-prompt-to-production.pdf"
+  }
+}

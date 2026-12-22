@@ -150,6 +150,11 @@ export function EventModal({ event, onClose }: { event: Event | null; onClose: (
               </li>
             ))}
           </ul>
+          {event.deck && (
+            <a href={event.deck.href} download className="mt-8 inline-block rounded-full accent-gradient px-7 py-3 text-sm font-semibold text-black transition hover:scale-105">
+              {event.deck.label} ↓
+            </a>
+          )}
         </div>
       )}
     </Modal>
